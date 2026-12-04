@@ -15,54 +15,96 @@
 <meta property="og:url" content="https://panisto.app/nl/">
 <meta property="og:image" content="https://panisto.app/assets/og.png">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
-<link rel="preload" href="/assets/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
 </head>
-<body>
+<body class="is-home">
 <a class="skip" href="#main">Naar de inhoud</a>
-<header class="top"><div class="wrap top-in">
-  <a class="brand" href="/nl/"><img src="/assets/logo.svg" alt="" width="36" height="36"><span>Panisto</span></a>
-  <nav aria-label="Taal"><a class="lang" href="/" hreflang="en" lang="en">English</a></nav>
+<header class="nav"><div class="wrap nav-in">
+  <a class="brand" href="/nl/" aria-label="Panisto, Home"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+  <nav class="nav-links" aria-label="Hoofdmenu"><a href="#how">Hoe het werkt</a><a href="#features">Functies</a><a href="#privacy">Privacy</a></nav>
+  <div class="lang-switch" role="group" aria-label="Taal"><span class="on" aria-current="true">NL</span><a href="/" hreflang="en" lang="en" aria-label="English">EN</a></div>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap hero-in">
-  <img class="hero-logo" src="/assets/logo.svg" alt="Panisto-logo: een koekenpan met stoom" width="132" height="132">
-  <h1>Panisto</h1>
-  <p class="tagline">Recepten en boodschappen, gedeeld met je huishouden.</p>
-  <p class="lead">Plan de maaltijden van de week, maak er één boodschappenlijst van die iedereen kan afvinken, en kook met elke allergie en elk dieet aan tafel in gedachten.</p>
-  <p class="soon"><span class="pill">Binnenkort in Google Play</span></p>
-  <p class="soon-note">Panisto wordt getest op Android. De vermelding in de Play Store volgt snel.</p>
-</div></section>
-<section class="wrap block" aria-labelledby="f">
-  <h2 id="f">Alles van recept tot bord</h2>
-  <ul class="grid">
-    <li class="card"><span class="emoji" aria-hidden="true">🛒</span><h3>Eén gedeelde lijst</h3><p>Iedereen in je huishouden voegt items toe en vinkt ze live af. Items staan per schap, in de volgorde van jouw winkel.</p></li>
-    <li class="card"><span class="emoji" aria-hidden="true">📖</span><h3>Recepten van overal</h3><p>Importeer een recept van een website, een social video of een foto van een kookboekpagina. Hoeveelheden passen zich aan het aantal mensen aan tafel aan.</p></li>
-    <li class="card"><span class="emoji" aria-hidden="true">🗓️</span><h3>Een weekplan dat boodschappen doet</h3><p>Plan de maaltijden van de week en zet alleen op de lijst wat je nog niet hebt.</p></li>
-    <li class="card"><span class="emoji" aria-hidden="true">🛡️</span><h3>Veilig voor iedereen aan tafel</h3><p>Vul per persoon allergieën, diëten en afkeuren in. Panisto waarschuwt en stelt vervangers voor. Lees ook altijd het etiket.</p></li>
-    <li class="card"><span class="emoji" aria-hidden="true">👩‍🍳</span><h3>Kookmodus</h3><p>Eén stap tegelijk, met timers uit het recept en een scherm dat aan blijft.</p></li>
-    <li class="card"><span class="emoji" aria-hidden="true">💳</span><h3>Klantenkaarten</h3><p>Al je klantenkaarten op één plek, gedeeld met je huishouden.</p></li>
-  </ul>
-</section>
-<section class="wrap block" aria-labelledby="p">
-  <div class="promise">
-    <h2 id="p">Jouw keuken, niet onze zaak</h2>
-    <ul><li>Geen advertenties.</li><li>We verkopen je gegevens nooit.</li><li>Geen volgen in andere apps of websites.</li><li>Gegevens opgeslagen in de EU.</li><li>Verwijder je account en gegevens wanneer je wilt, gewoon in de app.</li></ul>
-    <p><a href="/nl/privacy/">Privacybeleid</a> · <a href="/nl/terms/">Gebruiksvoorwaarden</a></p>
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="dot"></span>Voor huishoudens die samen koken</p>
+    <h1>Eten geregeld. <span class="accent">Samen.</span></h1>
+    <p class="lead">Plan de maaltijden van de week, maak er één boodschappenlijst van die iedereen kan afvinken, en kook met elke allergie en elk dieet aan tafel in gedachten.</p>
+    <div class="ctas">
+      <span class="store" role="note"><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.8v16.4a1 1 0 0 0 1.5.9l14-8.2a1 1 0 0 0 0-1.8l-14-8.2A1 1 0 0 0 5 3.8z"/></svg><span><small>Android · nu in testfase</small>Binnenkort in Google Play</span></span>
+      <a class="ghost" href="#how">Bekijk wat het doet <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+    </div>
+    <ul class="trust"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Geen advertenties</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Geen tracking</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Gegevens in de EU</li></ul>
   </div>
-</section>
+  <div class="stage" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="phone"><div class="screen">
+    <div class="m-top"><span class="m-title">Weekendlijst</span><span class="m-left">nog 4</span></div>
+    <div class="m-bar"><span style="width:43%"></span></div>
+    <div class="m-aisle">Groente &amp; fruit</div><div class="m-row done"><span class="m-check"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="m-name">Cherrytomaten <em>250 g</em></span><span class="m-who m-S" title="Toegevoegd door">S</span></div><div class="m-row done"><span class="m-check"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="m-name">Basilicum <em>1 bos</em></span><span class="m-who m-H" title="Toegevoegd door">H</span></div><div class="m-row"><span class="m-check"></span><span class="m-name">Rode ui <em>2</em></span><span class="m-who m-S" title="Toegevoegd door">S</span></div><div class="m-aisle">Zuivel &amp; eieren</div><div class="m-row"><span class="m-check"></span><span class="m-name">Scharreleieren <em>6</em></span><span class="m-who m-H" title="Toegevoegd door">H</span></div><div class="m-row done"><span class="m-check"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="m-name">Parmezaan <em>80 g</em></span><span class="m-who m-S" title="Toegevoegd door">S</span></div><div class="m-aisle">Voorraad</div><div class="m-row"><span class="m-check"></span><span class="m-name">Penne <em>500 g</em></span><span class="m-who m-H" title="Toegevoegd door">H</span></div><div class="m-row warn"><span class="m-check"></span><span class="m-name">Pijnboompitten</span><span class="m-who m-S" title="Toegevoegd door">S</span></div>
+  </div></div>
+  <div class="float f1"><span class="f-ico warn"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 17.2v.3"/></svg></span><span><b>Niet voor Noor: noten</b><small>Vervang: zonnebloempitten</small></span></div>
+  <div class="float f2"><span class="f-ico">🍝</span><span><small>Vanavond</small><b>Pasta pesto</b><small>3 van 5 in huis</small></span></div>
+</div>
+</div></section>
+
+<section class="section" id="how" aria-labelledby="how-h"><div class="wrap">
+  <div class="sec-head"><h2 id="how-h">Van recept tot bord</h2><p>Vier stappen, live gedeeld met iedereen in je huishouden.</p></div>
+  <ol class="steps">
+    <li class="step reveal"><span class="num">1</span><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 11.5h5"/></svg></span><h3>Bewaar recepten</h3><p>Van een website, een social video of een foto van een kookboekpagina.</p></li>
+    <li class="step reveal"><span class="num">2</span><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Plan de week</h3><p>Kies maaltijden per dag. Hoeveelheden passen zich aan wie er mee-eet aan.</p></li>
+    <li class="step reveal"><span class="num">3</span><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.2L21 7.5H6"/></svg></span><h3>Samen boodschappen</h3><p>Eén lijst, per schap. Vink af vanuit twee winkels tegelijk.</p></li>
+    <li class="step reveal"><span class="num">4</span><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></span><h3>Koken</h3><p>Eén stap tegelijk, met timers en een scherm dat aan blijft.</p></li>
+  </ol>
+</div></section>
+
+<section class="section alt" id="features" aria-labelledby="feat-h"><div class="wrap">
+  <div class="sec-head"><h2 id="feat-h">Alles wat je keuken nodig heeft</h2><p>Gemaakt voor echte huishoudens: drukke doordeweekse avonden, kieskeurige eters en allergieën inbegrepen.</p></div>
+  <ul class="bento">
+    <li class="feat reveal big"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.2L21 7.5H6"/></svg></span><h3>Eén gedeelde lijst</h3><p>Iedereen voegt items toe en vinkt ze live af. Items staan per schap, in de volgorde van jouw winkel.</p></li>
+    <li class="feat reveal big"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.5"/></svg></span><h3>Veilig voor iedereen aan tafel</h3><p>Vul per persoon allergieën, diëten en afkeuren in. Panisto markeert recepten die een aanpassing nodig hebben en stelt vervangers voor. Lees ook altijd het etiket.</p></li>
+    <li class="feat reveal"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 11.5h5"/></svg></span><h3>Recepten van overal</h3><p>Importeer van een website, een social video of een foto van een kookboekpagina.</p></li>
+    <li class="feat reveal"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Een weekplan dat boodschappen doet</h3><p>Plan maaltijden en zet alleen wat ontbreekt op de lijst.</p></li>
+    <li class="feat reveal"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></span><h3>Kookmodus</h3><p>Eén stap tegelijk, met timers uit het recept.</p></li>
+    <li class="feat reveal"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h4"/></svg></span><h3>Klantenkaarten</h3><p>Al je klantenkaarten op één plek, gedeeld met je huishouden.</p></li>
+  </ul>
+</div></section>
+
+<section class="section" id="privacy" aria-labelledby="priv-h"><div class="wrap">
+  <div class="promise reveal">
+    <div class="promise-copy">
+      <h2 id="priv-h">Jouw keuken, niet onze zaak</h2>
+      <p>Je recepten, je lijsten en de mensen aan je tafel zijn van jou. Wij houden ze alleen veilig.</p>
+      <a class="link-arrow" href="/nl/privacy/">Lees het privacybeleid <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <ul class="checks"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Nooit advertenties</span></li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>We verkopen je gegevens nooit</span></li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Geen volgen in andere apps of websites</span></li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Opgeslagen in de EU (Frankfurt)</span></li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Download of verwijder je gegevens wanneer je wilt, gewoon in de app</span></li></ul>
+  </div>
+</div></section>
+
+<section class="section cta-sec" aria-labelledby="cta-h"><div class="wrap">
+  <div class="cta reveal">
+    <img src="/assets/logo.svg" alt="" width="72" height="72">
+    <h2 id="cta-h">Binnenkort in Google Play</h2>
+    <p>Panisto wordt nu getest op Android. De vermelding in de Play Store volgt snel.</p>
+  </div>
+</div></section>
 </main>
-<footer class="foot"><div class="wrap foot-in">
-  <nav class="foot-links" aria-label="Footer">
-    <a href="/nl/">Home</a>
-    <a href="/nl/privacy/">Privacybeleid</a>
-    <a href="/nl/terms/">Gebruiksvoorwaarden</a>
-    
-    <a href="/" hreflang="en" lang="en">English</a>
-  </nav>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="/nl/"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+      <p>Recepten en boodschappen, gedeeld met je huishouden.</p>
+    </div>
+    <nav aria-label="Product"><h2>Product</h2><a href="/nl/#how">Hoe het werkt</a><a href="/nl/#features">Functies</a></nav>
+    <nav aria-label="Juridisch"><h2>Juridisch</h2><a href="/nl/privacy/">Privacybeleid</a><a href="/nl/terms/">Gebruiksvoorwaarden</a></nav>
+    <nav aria-label="Taal"><h2>Taal</h2><a href="/nl/" aria-current="true">Nederlands</a><a href="/" hreflang="en" lang="en">English</a></nav>
+  </div>
   <p class="copy">© 2026 Panisto</p>
 </div></footer>
 </body>

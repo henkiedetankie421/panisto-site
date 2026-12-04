@@ -15,54 +15,96 @@
 <meta property="og:url" content="https://panisto.app/">
 <meta property="og:image" content="https://panisto.app/assets/og.png">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
-<link rel="preload" href="/assets/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
 </head>
-<body>
+<body class="is-home">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap top-in">
-  <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="36" height="36"><span>Panisto</span></a>
-  <nav aria-label="Language"><a class="lang" href="/nl/" hreflang="nl" lang="nl">Nederlands</a></nav>
+<header class="nav"><div class="wrap nav-in">
+  <a class="brand" href="/" aria-label="Panisto, Home"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+  <nav class="nav-links" aria-label="Main"><a href="#how">How it works</a><a href="#features">Features</a><a href="#privacy">Privacy</a></nav>
+  <div class="lang-switch" role="group" aria-label="Language"><span class="on" aria-current="true">EN</span><a href="/nl/" hreflang="nl" lang="nl" aria-label="Nederlands">NL</a></div>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap hero-in">
-  <img class="hero-logo" src="/assets/logo.svg" alt="Panisto logo: a skillet with steam" width="132" height="132">
-  <h1>Panisto</h1>
-  <p class="tagline">Recipes and groceries, shared with your household.</p>
-  <p class="lead">Plan the week's dinners, turn them into one shopping list everyone can tick off, and cook with every allergy and diet at the table in mind.</p>
-  <p class="soon"><span class="pill">Coming soon to Google Play</span></p>
-  <p class="soon-note">Panisto is in testing on Android. The Play Store listing follows soon.</p>
-</div></section>
-<section class="wrap block" aria-labelledby="f">
-  <h2 id="f">Everything from recipe to plate</h2>
-  <ul class="grid">
-    <li class="card"><span class="emoji" aria-hidden="true">🛒</span><h3>One shared list</h3><p>Everyone in your household adds and ticks off items live. Items sort by aisle, in the order of your own shop.</p></li>
-    <li class="card"><span class="emoji" aria-hidden="true">📖</span><h3>Recipes from anywhere</h3><p>Import a recipe from a website, a social video or a photo of a cookbook page. Amounts scale to the number of people at the table.</p></li>
-    <li class="card"><span class="emoji" aria-hidden="true">🗓️</span><h3>A week plan that shops for you</h3><p>Plan dinners for the week and add only what you don't have yet to the list.</p></li>
-    <li class="card"><span class="emoji" aria-hidden="true">🛡️</span><h3>Safe for everyone at the table</h3><p>Add allergies, diets and dislikes per person. Panisto warns you and suggests swaps. Always check the label too.</p></li>
-    <li class="card"><span class="emoji" aria-hidden="true">👩‍🍳</span><h3>Cook mode</h3><p>One step at a time, with timers taken from the recipe and the screen kept on.</p></li>
-    <li class="card"><span class="emoji" aria-hidden="true">💳</span><h3>Loyalty cards</h3><p>Keep your store cards in one place, shared with your household.</p></li>
-  </ul>
-</section>
-<section class="wrap block" aria-labelledby="p">
-  <div class="promise">
-    <h2 id="p">Your kitchen, not our business</h2>
-    <ul><li>No ads.</li><li>We never sell your data.</li><li>No tracking across apps or websites.</li><li>Data stored in the EU.</li><li>Delete your account and data any time, right in the app.</li></ul>
-    <p><a href="/privacy/">Privacy policy</a> · <a href="/terms/">Terms of use</a></p>
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="dot"></span>For households that cook together</p>
+    <h1>Dinner, sorted. <span class="accent">Together.</span></h1>
+    <p class="lead">Plan the week's dinners, turn them into one shopping list everyone can tick off, and cook with every allergy and diet at the table in mind.</p>
+    <div class="ctas">
+      <span class="store" role="note"><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.8v16.4a1 1 0 0 0 1.5.9l14-8.2a1 1 0 0 0 0-1.8l-14-8.2A1 1 0 0 0 5 3.8z"/></svg><span><small>Android · now in testing</small>Coming soon to Google Play</span></span>
+      <a class="ghost" href="#how">See what it does <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+    </div>
+    <ul class="trust"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No ads</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No tracking</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Data stored in the EU</li></ul>
   </div>
-</section>
+  <div class="stage" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="phone"><div class="screen">
+    <div class="m-top"><span class="m-title">Weekend groceries</span><span class="m-left">4 left</span></div>
+    <div class="m-bar"><span style="width:43%"></span></div>
+    <div class="m-aisle">Produce</div><div class="m-row done"><span class="m-check"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="m-name">Cherry tomatoes <em>250 g</em></span><span class="m-who m-S" title="Added by">S</span></div><div class="m-row done"><span class="m-check"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="m-name">Basil <em>1 bunch</em></span><span class="m-who m-H" title="Added by">H</span></div><div class="m-row"><span class="m-check"></span><span class="m-name">Red onion <em>2</em></span><span class="m-who m-S" title="Added by">S</span></div><div class="m-aisle">Dairy &amp; eggs</div><div class="m-row"><span class="m-check"></span><span class="m-name">Free-range eggs <em>6</em></span><span class="m-who m-H" title="Added by">H</span></div><div class="m-row done"><span class="m-check"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="m-name">Parmesan <em>80 g</em></span><span class="m-who m-S" title="Added by">S</span></div><div class="m-aisle">Pantry</div><div class="m-row"><span class="m-check"></span><span class="m-name">Penne <em>500 g</em></span><span class="m-who m-H" title="Added by">H</span></div><div class="m-row warn"><span class="m-check"></span><span class="m-name">Pine nuts</span><span class="m-who m-S" title="Added by">S</span></div>
+  </div></div>
+  <div class="float f1"><span class="f-ico warn"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 17.2v.3"/></svg></span><span><b>Not for Noor: tree nuts</b><small>Swap: sunflower seeds</small></span></div>
+  <div class="float f2"><span class="f-ico">🍝</span><span><small>Tonight</small><b>Pasta pesto</b><small>3 of 5 at home</small></span></div>
+</div>
+</div></section>
+
+<section class="section" id="how" aria-labelledby="how-h"><div class="wrap">
+  <div class="sec-head"><h2 id="how-h">From recipe to plate</h2><p>Four steps, shared live with everyone in your household.</p></div>
+  <ol class="steps">
+    <li class="step reveal"><span class="num">1</span><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 11.5h5"/></svg></span><h3>Save recipes</h3><p>From a website, a social video or a photo of a cookbook page.</p></li>
+    <li class="step reveal"><span class="num">2</span><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Plan the week</h3><p>Pick dinners for each day. Amounts scale to who's eating.</p></li>
+    <li class="step reveal"><span class="num">3</span><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.2L21 7.5H6"/></svg></span><h3>Shop together</h3><p>One list, sorted by aisle. Tick it off from two shops at once.</p></li>
+    <li class="step reveal"><span class="num">4</span><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></span><h3>Cook</h3><p>One step at a time, with timers and the screen kept on.</p></li>
+  </ol>
+</div></section>
+
+<section class="section alt" id="features" aria-labelledby="feat-h"><div class="wrap">
+  <div class="sec-head"><h2 id="feat-h">Everything your kitchen needs</h2><p>Built for real households: busy weeknights, picky eaters and allergies included.</p></div>
+  <ul class="bento">
+    <li class="feat reveal big"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.2L21 7.5H6"/></svg></span><h3>One shared list</h3><p>Everyone adds and ticks off items live. Items sort by aisle, in the order of your own shop.</p></li>
+    <li class="feat reveal big"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.5"/></svg></span><h3>Safe for everyone at the table</h3><p>Add allergies, diets and dislikes per person. Panisto flags recipes that need a change and suggests swaps. Always check the label too.</p></li>
+    <li class="feat reveal"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 11.5h5"/></svg></span><h3>Recipes from anywhere</h3><p>Import from a website, a social video or a photo of a cookbook page.</p></li>
+    <li class="feat reveal"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="m9 15 2 2 4-4"/></svg></span><h3>A week plan that shops for you</h3><p>Plan dinners and add only what's missing to the list.</p></li>
+    <li class="feat reveal"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg></span><h3>Cook mode</h3><p>One step at a time, with timers taken from the recipe.</p></li>
+    <li class="feat reveal"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h4"/></svg></span><h3>Loyalty cards</h3><p>All your store cards in one place, shared with the household.</p></li>
+  </ul>
+</div></section>
+
+<section class="section" id="privacy" aria-labelledby="priv-h"><div class="wrap">
+  <div class="promise reveal">
+    <div class="promise-copy">
+      <h2 id="priv-h">Your kitchen, not our business</h2>
+      <p>Your recipes, your lists and the people at your table are yours. We just keep them safe.</p>
+      <a class="link-arrow" href="/privacy/">Read the privacy policy <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <ul class="checks"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>No ads, ever</span></li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>We never sell your data</span></li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>No tracking across apps or websites</span></li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Stored in the EU (Frankfurt)</span></li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Download or delete your data any time, right in the app</span></li></ul>
+  </div>
+</div></section>
+
+<section class="section cta-sec" aria-labelledby="cta-h"><div class="wrap">
+  <div class="cta reveal">
+    <img src="/assets/logo.svg" alt="" width="72" height="72">
+    <h2 id="cta-h">Coming soon to Google Play</h2>
+    <p>Panisto is being tested on Android right now. The Play Store listing follows soon.</p>
+  </div>
+</div></section>
 </main>
-<footer class="foot"><div class="wrap foot-in">
-  <nav class="foot-links" aria-label="Footer">
-    <a href="/">Home</a>
-    <a href="/privacy/">Privacy policy</a>
-    <a href="/terms/">Terms of use</a>
-    
-    <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
-  </nav>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+      <p>Recipes and groceries, shared with your household.</p>
+    </div>
+    <nav aria-label="Product"><h2>Product</h2><a href="/#how">How it works</a><a href="/#features">Features</a></nav>
+    <nav aria-label="Legal"><h2>Legal</h2><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a></nav>
+    <nav aria-label="Language"><h2>Language</h2><a href="/" aria-current="true">English</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></nav>
+  </div>
   <p class="copy">© 2026 Panisto</p>
 </div></footer>
 </body>

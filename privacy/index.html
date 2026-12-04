@@ -15,43 +15,57 @@
 <meta property="og:url" content="https://panisto.app/privacy/">
 <meta property="og:image" content="https://panisto.app/assets/og.png">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
-<link rel="preload" href="/assets/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
 </head>
-<body>
+<body class="is-doc">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap top-in">
-  <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="36" height="36"><span>Panisto</span></a>
-  <nav aria-label="Language"><a class="lang" href="/nl/privacy/" hreflang="nl" lang="nl">Nederlands</a></nav>
+<header class="nav"><div class="wrap nav-in">
+  <a class="brand" href="/" aria-label="Panisto, Home"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+  <nav class="nav-links" aria-label="Main"><a href="/">Home</a><a href="/privacy/" aria-current="page">Privacy policy</a><a href="/terms/">Terms of use</a></nav>
+  <div class="lang-switch" role="group" aria-label="Language"><span class="on" aria-current="true">EN</span><a href="/nl/privacy/" hreflang="nl" lang="nl" aria-label="Nederlands">NL</a></div>
 </div></header>
 <main id="main">
-<article class="wrap legal">
+<section class="doc-head"><div class="wrap">
+  <p class="crumbs"><a href="/">Panisto</a><span>/</span>Privacy policy</p>
   <h1>Privacy policy</h1>
-  <p class="updated">Last updated: 4 December 2026</p>
-  <p class="intro">Panisto is a shared household app for recipes, shopping lists, meal plans and loyalty cards. This policy explains what we store, why, who else sees it, and how you stay in control.</p>
-  <section><h2>Who is responsible</h2><p>The developer of Panisto is responsible for your data in Panisto.</p></section>
-  <section><h2>What we store</h2><ul><li>Account: your email address, your sign-in (a password stored only as a secure hash) and the first name you choose.</li><li>Sign in with Google (optional): Google shares your email address, name and profile picture link with us. We use them only to create and sign in to your account. We never see your Google password or anything else in your Google account.</li><li>Household content: recipes, shopping lists and items, meal plans, collections, pantry staples, store routes, and notes and ratings.</li><li>People at the table: names, portion size, diet, allergies and dislikes that you enter. Allergies and diets can be health-related, so they are stored only because you enter them, and only to warn you about recipes and to size portions.</li><li>Loyalty cards: store name, colour and the barcode number you scan or type.</li><li>Activity: who added or ticked an item, votes on meals, and when you cooked a recipe, so your household can see who did what.</li><li>Crash reports (optional): the screen you were on, the technical error, the app version and platform. No recipes, lists or names. You can switch this off in Settings &gt; Account.</li></ul></section>
-  <section><h2>Why we use it</h2><ul><li>To run the app for you and your household (this is the agreement you enter into by creating an account).</li><li>To keep the app working and fix crashes (our legitimate interest; you can opt out).</li><li>We do not show ads, we do not sell your data and we do not track you across other apps or websites.</li></ul></section>
-  <section><h2>Who else is involved</h2><ul><li>Your household: everyone in a household sees its recipes, lists, plans, cards and the people at the table. They see your first name next to what you add.</li><li>Supabase hosts the database and sign-in on servers in Frankfurt, Germany (EU).</li><li>Google: only if you choose Continue with Google, to confirm who you are.</li><li>Resend sends account emails (confirming your address, resetting your password) from servers in Ireland (EU). It receives your email address and the message.</li><li>AI model provider (via OpenRouter): when you import a recipe from a link, text or photo, the recipe content you chose is sent to an AI model to turn it into a clean recipe. New ingredient names you type are also sent so they can be translated once for everyone. Your name and email are not sent.</li><li>Open Food Facts: when you scan a product barcode, the barcode number is looked up there. Nothing else is sent.</li></ul></section>
-  <section><h2>How long we keep it</h2><ul><li>Until you delete it. Deleting a recipe, list or card removes it. Deleting your account (Settings &gt; Account &gt; Delete my account) removes your login and your personal data immediately.</li><li>Households with no one else in them are deleted with their content. In a shared household, recipes, lists and cards stay for the others, without your name attached, and ownership passes to the longest-standing member.</li></ul></section>
-  <section><h2>Your rights</h2><ul><li>Access and portability: Settings &gt; Account &gt; Download my data gives you a copy as a file.</li><li>Correction: you can edit everything in the app, including your name.</li><li>Deletion: Settings &gt; Account &gt; Delete my account.</li><li>You can also object to or restrict processing, or complain to your data protection authority (in the Netherlands: Autoriteit Persoonsgegevens).</li></ul></section>
-  <section><h2>Security</h2><p>Data travels over encrypted connections and is protected by per-household access rules in the database, so a household only ever sees its own data.</p></section>
-  <section><h2>Children</h2><p>Panisto is meant for adults. A parent can add a child as a person at the table (for portions and allergies); children do not need an account.</p></section>
-  <section><h2>Changes</h2><p>If this policy changes in a way that matters, we will say so in the app. The date at the top shows the latest version.</p></section>
-  <section><h2>Contact</h2><p>Use Settings &gt; Account &gt; Report a problem in the app.</p></section>
-</article>
+  <p class="chip"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="m9 15 2 2 4-4"/></svg>Last updated: 4 December 2026</p>
+  <p class="doc-intro">Panisto is a shared household app for recipes, shopping lists, meal plans and loyalty cards. This policy explains what we store, why, who else sees it, and how you stay in control.</p>
+</div></section>
+<div class="wrap doc-grid">
+  <aside class="toc">
+    <details open><summary><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></svg>On this page</summary><ol><li><a href="#who-is-responsible">Who is responsible</a></li><li><a href="#what-we-store">What we store</a></li><li><a href="#why-we-use-it">Why we use it</a></li><li><a href="#who-else-is-involved">Who else is involved</a></li><li><a href="#how-long-we-keep-it">How long we keep it</a></li><li><a href="#your-rights">Your rights</a></li><li><a href="#security">Security</a></li><li><a href="#children">Children</a></li><li><a href="#changes">Changes</a></li><li><a href="#contact">Contact</a></li></ol></details>
+  </aside>
+  <article class="doc">
+    <section id="who-is-responsible"><h2><span class="n">01</span>Who is responsible</h2><p>The developer of Panisto is responsible for your data in Panisto.</p></section>
+    <section id="what-we-store"><h2><span class="n">02</span>What we store</h2><ul><li>Account: your email address, your sign-in (a password stored only as a secure hash) and the first name you choose.</li><li>Sign in with Google (optional): Google shares your email address, name and profile picture link with us. We use them only to create and sign in to your account. We never see your Google password or anything else in your Google account.</li><li>Household content: recipes, shopping lists and items, meal plans, collections, pantry staples, store routes, and notes and ratings.</li><li>People at the table: names, portion size, diet, allergies and dislikes that you enter. Allergies and diets can be health-related, so they are stored only because you enter them, and only to warn you about recipes and to size portions.</li><li>Loyalty cards: store name, colour and the barcode number you scan or type.</li><li>Activity: who added or ticked an item, votes on meals, and when you cooked a recipe, so your household can see who did what.</li><li>Crash reports (optional): the screen you were on, the technical error, the app version and platform. No recipes, lists or names. You can switch this off in Settings &gt; Account.</li></ul></section>
+    <section id="why-we-use-it"><h2><span class="n">03</span>Why we use it</h2><ul><li>To run the app for you and your household (this is the agreement you enter into by creating an account).</li><li>To keep the app working and fix crashes (our legitimate interest; you can opt out).</li><li>We do not show ads, we do not sell your data and we do not track you across other apps or websites.</li></ul></section>
+    <section id="who-else-is-involved"><h2><span class="n">04</span>Who else is involved</h2><ul><li>Your household: everyone in a household sees its recipes, lists, plans, cards and the people at the table. They see your first name next to what you add.</li><li>Supabase hosts the database and sign-in on servers in Frankfurt, Germany (EU).</li><li>Google: only if you choose Continue with Google, to confirm who you are.</li><li>Resend sends account emails (confirming your address, resetting your password) from servers in Ireland (EU). It receives your email address and the message.</li><li>AI model provider (via OpenRouter): when you import a recipe from a link, text or photo, the recipe content you chose is sent to an AI model to turn it into a clean recipe. New ingredient names you type are also sent so they can be translated once for everyone. Your name and email are not sent.</li><li>Open Food Facts: when you scan a product barcode, the barcode number is looked up there. Nothing else is sent.</li></ul></section>
+    <section id="how-long-we-keep-it"><h2><span class="n">05</span>How long we keep it</h2><ul><li>Until you delete it. Deleting a recipe, list or card removes it. Deleting your account (Settings &gt; Account &gt; Delete my account) removes your login and your personal data immediately.</li><li>Households with no one else in them are deleted with their content. In a shared household, recipes, lists and cards stay for the others, without your name attached, and ownership passes to the longest-standing member.</li></ul></section>
+    <section id="your-rights"><h2><span class="n">06</span>Your rights</h2><ul><li>Access and portability: Settings &gt; Account &gt; Download my data gives you a copy as a file.</li><li>Correction: you can edit everything in the app, including your name.</li><li>Deletion: Settings &gt; Account &gt; Delete my account.</li><li>You can also object to or restrict processing, or complain to your data protection authority (in the Netherlands: Autoriteit Persoonsgegevens).</li></ul></section>
+    <section id="security"><h2><span class="n">07</span>Security</h2><p>Data travels over encrypted connections and is protected by per-household access rules in the database, so a household only ever sees its own data.</p></section>
+    <section id="children"><h2><span class="n">08</span>Children</h2><p>Panisto is meant for adults. A parent can add a child as a person at the table (for portions and allergies); children do not need an account.</p></section>
+    <section id="changes"><h2><span class="n">09</span>Changes</h2><p>If this policy changes in a way that matters, we will say so in the app. The date at the top shows the latest version.</p></section>
+    <section id="contact"><h2><span class="n">10</span>Contact</h2><p>Use Settings &gt; Account &gt; Report a problem in the app.</p></section>
+    <p class="totop"><a href="#main">Back to top ↑</a></p>
+  </article>
+</div>
 </main>
-<footer class="foot"><div class="wrap foot-in">
-  <nav class="foot-links" aria-label="Footer">
-    <a href="/">Home</a>
-    <a href="/privacy/">Privacy policy</a>
-    <a href="/terms/">Terms of use</a>
-    
-    <a href="/nl/privacy/" hreflang="nl" lang="nl">Nederlands</a>
-  </nav>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+      <p>Recipes and groceries, shared with your household.</p>
+    </div>
+    <nav aria-label="Product"><h2>Product</h2><a href="/#how">How it works</a><a href="/#features">Features</a></nav>
+    <nav aria-label="Legal"><h2>Legal</h2><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a></nav>
+    <nav aria-label="Language"><h2>Language</h2><a href="/privacy/" aria-current="true">English</a><a href="/nl/privacy/" hreflang="nl" lang="nl">Nederlands</a></nav>
+  </div>
   <p class="copy">© 2026 Panisto</p>
 </div></footer>
 </body>

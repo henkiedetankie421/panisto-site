@@ -16,30 +16,34 @@
 <meta property="og:url" content="https://panisto.app/">
 <meta property="og:image" content="https://panisto.app/assets/og.png">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
-<link rel="preload" href="/assets/fraunces-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
 </head>
-<body>
+<body class="is-doc">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap top-in">
-  <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="36" height="36"><span>Panisto</span></a>
-  <nav aria-label="Language"><a class="lang" href="/nl/" hreflang="nl" lang="nl">Nederlands</a></nav>
+<header class="nav"><div class="wrap nav-in">
+  <a class="brand" href="/" aria-label="Panisto, Home"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+  <nav class="nav-links" aria-label="Main"><a href="/">Home</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a></nav>
+  <div class="lang-switch" role="group" aria-label="Language"><span class="on" aria-current="true">EN</span><a href="/nl/" hreflang="nl" lang="nl" aria-label="Nederlands">NL</a></div>
 </div></header>
 <main id="main">
-<section class="wrap legal" lang="en"><h1>Page not found</h1><p><a href="/">This page doesn't exist. Go back to the home page.</a></p></section>
-<section class="wrap legal" lang="nl"><h1>Pagina niet gevonden</h1><p><a href="/nl/">Deze pagina bestaat niet. Ga terug naar de startpagina.</a></p></section>
+<section class="doc-head nf"><div class="wrap"><div lang="en"><h1>Page not found</h1><p class="doc-intro">This page doesn't exist. <a href="/">Go to the home page</a></p></div><div lang="nl"><h1>Pagina niet gevonden</h1><p class="doc-intro">Deze pagina bestaat niet. <a href="/nl/">Naar de startpagina</a></p></div></div></section>
 </main>
-<footer class="foot"><div class="wrap foot-in">
-  <nav class="foot-links" aria-label="Footer">
-    <a href="/">Home</a>
-    <a href="/privacy/">Privacy policy</a>
-    <a href="/terms/">Terms of use</a>
-    
-    <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
-  </nav>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+      <p>Recipes and groceries, shared with your household.</p>
+    </div>
+    <nav aria-label="Product"><h2>Product</h2><a href="/#how">How it works</a><a href="/#features">Features</a></nav>
+    <nav aria-label="Legal"><h2>Legal</h2><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a></nav>
+    <nav aria-label="Language"><h2>Language</h2><a href="/" aria-current="true">English</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></nav>
+  </div>
   <p class="copy">© 2026 Panisto</p>
 </div></footer>
 </body>
