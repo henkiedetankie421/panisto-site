@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://panisto.app/</loc></url>
-  <url><loc>https://panisto.app/privacy/</loc></url>
-  <url><loc>https://panisto.app/terms/</loc></url>
-  <url><loc>https://panisto.app/nl/</loc></url>
-  <url><loc>https://panisto.app/nl/privacy/</loc></url>
-  <url><loc>https://panisto.app/nl/terms/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://panisto.app/</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://panisto.app/"/><xhtml:link rel="alternate" hreflang="nl" href="https://panisto.app/nl/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://panisto.app/"/></url>
+  <url><loc>https://panisto.app/faq/</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://panisto.app/faq/"/><xhtml:link rel="alternate" hreflang="nl" href="https://panisto.app/nl/faq/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://panisto.app/faq/"/></url>
+  <url><loc>https://panisto.app/privacy/</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://panisto.app/privacy/"/><xhtml:link rel="alternate" hreflang="nl" href="https://panisto.app/nl/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://panisto.app/privacy/"/></url>
+  <url><loc>https://panisto.app/terms/</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://panisto.app/terms/"/><xhtml:link rel="alternate" hreflang="nl" href="https://panisto.app/nl/terms/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://panisto.app/terms/"/></url>
+  <url><loc>https://panisto.app/nl/</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://panisto.app/"/><xhtml:link rel="alternate" hreflang="nl" href="https://panisto.app/nl/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://panisto.app/"/></url>
+  <url><loc>https://panisto.app/nl/faq/</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://panisto.app/faq/"/><xhtml:link rel="alternate" hreflang="nl" href="https://panisto.app/nl/faq/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://panisto.app/faq/"/></url>
+  <url><loc>https://panisto.app/nl/privacy/</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://panisto.app/privacy/"/><xhtml:link rel="alternate" hreflang="nl" href="https://panisto.app/nl/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://panisto.app/privacy/"/></url>
+  <url><loc>https://panisto.app/nl/terms/</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://panisto.app/terms/"/><xhtml:link rel="alternate" hreflang="nl" href="https://panisto.app/nl/terms/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://panisto.app/terms/"/></url>
 </urlset>
