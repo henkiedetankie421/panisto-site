@@ -1,0 +1,77 @@
+/* panisto.app. Colours from panisto/07-design-system.md and the logo. No external requests, no cookies.
+   Fraunces (c) The Fraunces Project Authors, SIL Open Font License 1.1, self-hosted. */
+@font-face { font-family: "Fraunces"; font-weight: 700; font-style: normal; font-display: swap; src: url("/assets/fraunces-700.woff2") format("woff2"); }
+
+:root {
+  --page: #FFFFFF; --canvas: #F8FAFC; --card: #FFFFFF; --line: #E9EEF4;
+  --fg: #0F172A; --muted: #475569; --faint: #5C6A80;
+  --brand: #04805C; --brand-dark: #047857; --brand-soft: #ECFDF5;
+  --hero: #0A3D2E; --hero-fg: #F4EBD6; --hero-muted: #D9CFB8;
+  --shadow: 0 1px 2px rgba(15, 23, 42, .04), 0 8px 24px rgba(15, 23, 42, .06);
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0B0F19; --canvas: #0B0F19; --card: #1A2335; --line: #273346;
+    --fg: #F1F5F9; --muted: #B0BCCD; --faint: #94A3B8;
+    --brand-dark: #34D399; --brand-soft: #10312C;
+    --hero: #04231A; --shadow: none;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--canvas); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--brand-dark); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; border-radius: 6px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--card); padding: 8px 12px; z-index: 9; }
+.skip:focus { left: 8px; }
+h1, h2, h3, .brand span { font-family: "Fraunces", Georgia, serif; font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
+
+/* Header */
+.top { background: var(--hero); color: var(--hero-fg); }
+.top-in { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--hero-fg); text-decoration: none; font-size: 22px; }
+.brand img { border-radius: 9px; }
+.lang { color: var(--hero-fg); font-weight: 600; font-size: 15px; padding: 10px 4px; display: inline-block; }
+
+/* Home */
+.hero { background: var(--hero); color: var(--hero-fg); padding: 24px 0 64px; text-align: center; }
+.hero-in { max-width: 720px; }
+.hero-logo { border-radius: 30px; box-shadow: 0 10px 40px rgba(0, 0, 0, .25); }
+.hero h1 { font-size: clamp(44px, 9vw, 72px); margin: 20px 0 6px; }
+.tagline { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: clamp(21px, 4vw, 28px); line-height: 1.3; margin: 0 0 16px; }
+.lead { color: var(--hero-muted); font-size: 18px; margin: 0 auto 28px; max-width: 600px; }
+.pill { display: inline-block; background: var(--hero-fg); color: var(--hero); font-weight: 700; padding: 12px 22px; border-radius: 999px; }
+.soon { margin: 0; }
+.soon-note { color: var(--hero-muted); font-size: 15px; margin: 12px 0 0; }
+.block { padding-top: 56px; }
+.block h2 { font-size: clamp(28px, 5vw, 36px); margin: 0 0 24px; text-align: center; }
+.grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 24px; box-shadow: var(--shadow); }
+.card h3 { font-size: 21px; margin: 10px 0 6px; }
+.card p { color: var(--muted); margin: 0; font-size: 16px; }
+.emoji { font-size: 30px; line-height: 1; }
+.promise { background: var(--brand-soft); border-radius: 24px; padding: 32px 24px; text-align: center; }
+.promise ul { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; font-weight: 600; }
+.promise li::before { content: "✓ "; color: var(--brand-dark); }
+.promise p { margin: 0; }
+
+/* Legal pages */
+.legal { max-width: 760px; padding-top: 40px; }
+.legal h1 { font-size: clamp(34px, 6vw, 44px); margin: 0 0 6px; }
+.legal h2 { font-size: 23px; margin: 36px 0 8px; }
+.legal p, .legal li { color: var(--muted); }
+.legal ul { padding-left: 22px; margin: 0; }
+.legal li { margin: 6px 0; }
+.updated { color: var(--faint); font-size: 15px; margin: 0 0 16px; }
+.intro { font-size: 18px; }
+
+/* Footer */
+.foot { margin-top: 72px; border-top: 1px solid var(--line); background: var(--page); }
+.foot-in { padding-top: 24px; padding-bottom: 32px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.foot-links a { padding: 8px 0; display: inline-block; }
+.copy { color: var(--faint); margin: 0; font-size: 15px; }

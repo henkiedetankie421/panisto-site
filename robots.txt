@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://panisto.app/sitemap.xml
