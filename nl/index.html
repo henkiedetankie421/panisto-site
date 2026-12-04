@@ -27,7 +27,7 @@
 <a class="skip" href="#main">Naar de inhoud</a>
 <header class="nav"><div class="wrap nav-in">
   <a class="brand" href="/nl/" aria-label="Panisto, Home"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
-  <nav class="nav-links" aria-label="Hoofdmenu"><a href="#how">Hoe het werkt</a><a href="#features">Functies</a><a href="#privacy">Privacy</a></nav>
+  <nav class="nav-links" aria-label="Hoofdmenu"><a href="#try">Probeer het</a><a href="#how">Hoe het werkt</a><a href="#features">Functies</a><a href="#privacy">Privacy</a></nav>
   <div class="lang-switch" role="group" aria-label="Taal"><span class="on" aria-current="true">NL</span><a href="/" hreflang="en" lang="en" aria-label="English">EN</a></div>
 </div></header>
 <main id="main">
@@ -46,6 +46,52 @@
   <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
   <figure class="phone"><img src="/assets/screens/today-nl.webp" alt="Het Vandaag-scherm in Panisto: het eten van vanavond, hoeveel ingrediënten je in huis hebt en de gedeelde boodschappenlijst" width="1080" height="2340" fetchpriority="high"></figure>
 </div>
+</div></section>
+
+<section class="section demo-sec" id="try" aria-labelledby="try-h"><div class="wrap demo-grid">
+  <div class="demo-copy">
+    <h2 id="try-h">Probeer het: importeer een recept</h2>
+    <p class="demo-sub">Plak een kookvideo of een receptlink en Panisto maakt er een net recept van: ingrediënten, hoeveelheden en stappen, klaar voor je lijst.</p>
+    <ul class="demo-points"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Werkt met receptsites en met posts op Instagram, TikTok en YouTube</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Hoeveelheden passen zich aan de mensen aan tafel aan</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Elk ingrediënt wordt gecheckt op ieders allergieën</li></ul>
+    <p class="demo-note">Dit is een demo met voorbereide recepten. Niets wat je hier doet wordt ergens heen gestuurd.</p>
+  </div>
+  <div class="demo-device">
+    <figure class="phone demo-fallback" id="demo-fallback"><img src="/assets/screens/list-nl.webp" alt="" width="1080" height="2340" loading="lazy"></figure>
+    <div class="app" id="demo" hidden>
+      <p class="sr-only" aria-live="polite" data-status></p>
+      <div data-view="start">
+        <p class="app-title">Recept importeren</p>
+        <div class="picks">
+          <button type="button" class="pick" data-pick="reel" aria-pressed="false"><span aria-hidden="true">📱</span>Plak een reel</button>
+          <button type="button" class="pick" data-pick="link" aria-pressed="false"><span aria-hidden="true">🔗</span>Plak een receptlink</button>
+        </div>
+        <label class="field"><span>Link</span><input type="text" readonly data-url placeholder="Plak een link…"></label>
+        <button type="button" class="btn-primary" data-go disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>Recept importeren</button>
+        <p class="table-note"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.5"/></svg>Aan tafel: Sanne, Daan en Noor (geen zuivel)</p>
+      </div>
+      <div data-view="reading" hidden>
+        <p class="app-title">Recept wordt gelezen…</p>
+        <div class="loader" aria-hidden="true"><span></span></div>
+        <ol class="read-steps"><li>Post openen</li><li>Ingrediënten en hoeveelheden vinden</li><li>Duidelijke stappen schrijven</li><li>Allergieën aan tafel checken</li></ol>
+      </div>
+      <div data-view="recipe" hidden>
+        <div class="rc-head"><span class="rc-emoji" data-emoji aria-hidden="true"></span><div><h3 tabindex="-1"></h3><p class="rc-meta"><span data-source></span> · <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg><span data-time></span></p></div></div>
+        <p class="rc-flag" data-flag hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 17.2v.3"/></svg><span>Bevat zuivel, en dat mag Noor niet. Vervang het of laat het weg voor Noor.</span></p>
+        <div class="rc-serv"><span>Porties</span><div class="stepper"><button type="button" data-step="-1" aria-label="Minder porties">−</button><output data-servings aria-live="off"></output><button type="button" data-step="1" aria-label="Meer porties">+</button></div></div>
+        <ul class="rc-ings" data-ings></ul>
+        <button type="button" class="btn-primary" data-add><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.2L21 7.5H6"/></svg></button>
+        <button type="button" class="btn-ghost" data-again>Nog een recept importeren</button>
+      </div>
+      <div data-view="list" hidden>
+        <div class="ls-top"><button type="button" class="icon-btn" data-back aria-label="Terug naar het recept">←</button><span class="ls-left" data-left></span></div>
+        <h3 tabindex="-1">Demolijst</h3>
+        <div class="ls-items" data-items></div>
+        <button type="button" class="btn-ghost" data-again>Nog een recept importeren</button>
+      </div>
+    </div>
+  </div>
+  <script type="application/json" id="demo-i18n">{"pasted":"Link geplakt. Druk op Recept importeren.","ready":"Recept klaar.","from":"Van","allergy":"zuivel · niet voor Noor","add":"{n} op de lijst","servingsNow":"{n} porties","added":"{n} items op de lijst gezet.","left":"nog {n}","ticked":"{x} afgevinkt.","unticked":"{x} weer op de lijst.","aisles":{"produce":"Groente & fruit","meat":"Vlees & vis","dairy":"Zuivel & eieren","pantry":"Voorraad"}}</script>
+  <script src="/assets/demo.js" defer></script>
 </div></section>
 
 <section class="section" id="how" aria-labelledby="how-h"><div class="wrap">

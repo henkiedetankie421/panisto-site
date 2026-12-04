@@ -27,7 +27,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap nav-in">
   <a class="brand" href="/" aria-label="Panisto, Home"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
-  <nav class="nav-links" aria-label="Main"><a href="#how">How it works</a><a href="#features">Features</a><a href="#privacy">Privacy</a></nav>
+  <nav class="nav-links" aria-label="Main"><a href="#try">Try it</a><a href="#how">How it works</a><a href="#features">Features</a><a href="#privacy">Privacy</a></nav>
   <div class="lang-switch" role="group" aria-label="Language"><span class="on" aria-current="true">EN</span><a href="/nl/" hreflang="nl" lang="nl" aria-label="Nederlands">NL</a></div>
 </div></header>
 <main id="main">
@@ -46,6 +46,52 @@
   <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
   <figure class="phone"><img src="/assets/screens/today-en.webp" alt="The Today screen in Panisto: tonight's dinner, how many ingredients are at home, and the shared shopping list" width="1080" height="2340" fetchpriority="high"></figure>
 </div>
+</div></section>
+
+<section class="section demo-sec" id="try" aria-labelledby="try-h"><div class="wrap demo-grid">
+  <div class="demo-copy">
+    <h2 id="try-h">Try it: import a recipe</h2>
+    <p class="demo-sub">Paste a cooking reel or a recipe link and Panisto turns it into a clean recipe: ingredients, amounts and steps, ready for your list.</p>
+    <ul class="demo-points"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Works with recipe websites and with Instagram, TikTok and YouTube posts</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Amounts scale to the people at your table</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Every ingredient is checked against everyone's allergies</li></ul>
+    <p class="demo-note">This is a demo with prepared recipes. Nothing you do here is sent anywhere.</p>
+  </div>
+  <div class="demo-device">
+    <figure class="phone demo-fallback" id="demo-fallback"><img src="/assets/screens/list-en.webp" alt="" width="1080" height="2340" loading="lazy"></figure>
+    <div class="app" id="demo" hidden>
+      <p class="sr-only" aria-live="polite" data-status></p>
+      <div data-view="start">
+        <p class="app-title">Import recipe</p>
+        <div class="picks">
+          <button type="button" class="pick" data-pick="reel" aria-pressed="false"><span aria-hidden="true">📱</span>Paste a reel</button>
+          <button type="button" class="pick" data-pick="link" aria-pressed="false"><span aria-hidden="true">🔗</span>Paste a recipe link</button>
+        </div>
+        <label class="field"><span>Link</span><input type="text" readonly data-url placeholder="Paste a link…"></label>
+        <button type="button" class="btn-primary" data-go disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>Import recipe</button>
+        <p class="table-note"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.5"/></svg>At your table: Sam, Alex and Noor (no dairy)</p>
+      </div>
+      <div data-view="reading" hidden>
+        <p class="app-title">Reading the recipe…</p>
+        <div class="loader" aria-hidden="true"><span></span></div>
+        <ol class="read-steps"><li>Opening the post</li><li>Finding the ingredients and amounts</li><li>Writing clear steps</li><li>Checking allergies at your table</li></ol>
+      </div>
+      <div data-view="recipe" hidden>
+        <div class="rc-head"><span class="rc-emoji" data-emoji aria-hidden="true"></span><div><h3 tabindex="-1"></h3><p class="rc-meta"><span data-source></span> · <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg><span data-time></span></p></div></div>
+        <p class="rc-flag" data-flag hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 17.2v.3"/></svg><span>Contains dairy, which Noor can't have. Swap it or leave it out for Noor.</span></p>
+        <div class="rc-serv"><span>Servings</span><div class="stepper"><button type="button" data-step="-1" aria-label="Fewer servings">−</button><output data-servings aria-live="off"></output><button type="button" data-step="1" aria-label="More servings">+</button></div></div>
+        <ul class="rc-ings" data-ings></ul>
+        <button type="button" class="btn-primary" data-add><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.2L21 7.5H6"/></svg></button>
+        <button type="button" class="btn-ghost" data-again>Import another recipe</button>
+      </div>
+      <div data-view="list" hidden>
+        <div class="ls-top"><button type="button" class="icon-btn" data-back aria-label="Back to the recipe">←</button><span class="ls-left" data-left></span></div>
+        <h3 tabindex="-1">Demo list</h3>
+        <div class="ls-items" data-items></div>
+        <button type="button" class="btn-ghost" data-again>Import another recipe</button>
+      </div>
+    </div>
+  </div>
+  <script type="application/json" id="demo-i18n">{"pasted":"Link pasted. Press Import recipe.","ready":"Recipe ready.","from":"From","allergy":"dairy · not for Noor","add":"Add {n} to list","servingsNow":"{n} servings","added":"{n} items added to the list.","left":"{n} to get","ticked":"{x} ticked off.","unticked":"{x} back on the list.","aisles":{"produce":"Produce","meat":"Meat & seafood","dairy":"Dairy & eggs","pantry":"Pantry"}}</script>
+  <script src="/assets/demo.js" defer></script>
 </div></section>
 
 <section class="section" id="how" aria-labelledby="how-h"><div class="wrap">
