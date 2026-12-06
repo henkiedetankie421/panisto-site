@@ -3,11 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var L=["en","nl","de","es","fr"],K="panisto-lang",cur="nl",s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-setlang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-setlang"))}catch(e){}});
+var want=L.indexOf(s)>=0?s:null;
+if(!want&&cur==="en"){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+for(var i=0;i<n.length&&!want;i++){var c=String(n[i]).toLowerCase().split("-")[0];if(L.indexOf(c)>=0)want=c}}
+if(want&&want!==cur){var rest=location.pathname.replace(/^[/](nl|de|es|fr)(?=[/])/,"");
+location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}})();</script>
 <title>Panisto: recepten en boodschappen, gedeeld met je huishouden</title>
 <meta name="description" content="Panisto is een huishoud-app voor recepten, weekplannen en één gedeelde boodschappenlijst, met allergieën en diëten voor iedereen aan tafel.">
 <link rel="canonical" href="https://panisto.app/nl/">
 <link rel="alternate" hreflang="en" href="https://panisto.app/">
 <link rel="alternate" hreflang="nl" href="https://panisto.app/nl/">
+<link rel="alternate" hreflang="de" href="https://panisto.app/de/">
+<link rel="alternate" hreflang="es" href="https://panisto.app/es/">
+<link rel="alternate" hreflang="fr" href="https://panisto.app/fr/">
 <link rel="alternate" hreflang="x-default" href="https://panisto.app/">
 <meta name="theme-color" content="#0A3D2E">
 <meta property="og:title" content="Panisto: recepten en boodschappen, gedeeld met je huishouden">
@@ -21,14 +32,17 @@
 <meta property="og:site_name" content="Panisto">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Panisto: recepten en boodschappen, gedeeld met je huishouden">
 <meta name="twitter:description" content="Panisto is een huishoud-app voor recepten, weekplannen en één gedeelde boodschappenlijst, met allergieën en diëten voor iedereen aan tafel.">
 <meta name="twitter:image" content="https://panisto.app/assets/og-nl.png">
 <meta name="twitter:image:alt" content="Het Panisto-logo, een koekenpan, naast de woorden: Recepten en boodschappen, gedeeld met je huishouden.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://panisto.app/#org","name":"Panisto","url":"https://panisto.app/","logo":"https://panisto.app/assets/icon-512.png"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://panisto.app/#website","name":"Panisto","url":"https://panisto.app/","inLanguage":["en","nl"],"publisher":{"@id":"https://panisto.app/#org"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","@id":"https://panisto.app/#app","name":"Panisto","operatingSystem":"Android","applicationCategory":"LifestyleApplication","description":"Panisto is een huishoud-app voor recepten, weekplannen en één gedeelde boodschappenlijst, met allergieën en diëten voor iedereen aan tafel.","url":"https://panisto.app/nl/","image":"https://panisto.app/assets/icon-512.png","inLanguage":["en","nl"],"publisher":{"@id":"https://panisto.app/#org"},"screenshot":["https://panisto.app/assets/screens/today-nl.webp","https://panisto.app/assets/screens/recipe-nl.webp","https://panisto.app/assets/screens/plan-nl.webp","https://panisto.app/assets/screens/list-nl.webp","https://panisto.app/assets/screens/cook-nl.webp"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://panisto.app/#website","name":"Panisto","url":"https://panisto.app/","inLanguage":["en","nl","de","es","fr"],"publisher":{"@id":"https://panisto.app/#org"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","@id":"https://panisto.app/#app","name":"Panisto","operatingSystem":"Android","applicationCategory":"LifestyleApplication","description":"Panisto is een huishoud-app voor recepten, weekplannen en één gedeelde boodschappenlijst, met allergieën en diëten voor iedereen aan tafel.","url":"https://panisto.app/nl/","image":"https://panisto.app/assets/icon-512.png","inLanguage":["en","nl","de","es","fr"],"publisher":{"@id":"https://panisto.app/#org"},"screenshot":["https://panisto.app/assets/screens/today-nl.webp","https://panisto.app/assets/screens/recipe-nl.webp","https://panisto.app/assets/screens/plan-nl.webp","https://panisto.app/assets/screens/list-nl.webp","https://panisto.app/assets/screens/cook-nl.webp"]}</script>
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
@@ -41,7 +55,7 @@
 <header class="nav"><div class="wrap nav-in">
   <a class="brand" href="/nl/" aria-label="Panisto, Home"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
   <nav class="nav-links" aria-label="Hoofdmenu"><a href="#try">Probeer het</a><a href="#how">Hoe het werkt</a><a href="#features">Functies</a><a href="/nl/faq/">Veelgestelde vragen</a></nav>
-  <div class="lang-switch" role="group" aria-label="Taal"><span class="on" aria-current="true">NL</span><a href="/" hreflang="en" lang="en" aria-label="English">EN</a></div>
+  <div class="lang-switch" role="group" aria-label="Taal"><a href="/" hreflang="en" lang="en" data-setlang="en" aria-label="English">EN</a><span class="on" aria-current="true">NL</span><a href="/de/" hreflang="de" lang="de" data-setlang="de" aria-label="Deutsch">DE</a><a href="/es/" hreflang="es" lang="es" data-setlang="es" aria-label="Español">ES</a><a href="/fr/" hreflang="fr" lang="fr" data-setlang="fr" aria-label="Français">FR</a></div>
 </div></header>
 <main id="main">
 <section class="hero"><div class="wrap hero-in">
@@ -53,7 +67,7 @@
       <span class="store" role="note"><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.8v16.4a1 1 0 0 0 1.5.9l14-8.2a1 1 0 0 0 0-1.8l-14-8.2A1 1 0 0 0 5 3.8z"/></svg><span><small>Android · nu in testfase</small>Binnenkort in Google Play</span></span>
       <a class="ghost" href="#how">Bekijk wat het doet <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
     </div>
-    <ul class="trust"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Geen advertenties</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Geen tracking</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Gegevens in de EU</li></ul>
+    <ul class="trust"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Geen advertenties</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Geen tracking</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Gegevens in de EU</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>In 5 talen</li></ul>
   </div>
   <div class="stage">
   <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
@@ -157,7 +171,7 @@
     </div>
     <nav aria-label="Product"><h2>Product</h2><a href="/nl/#how">Hoe het werkt</a><a href="/nl/#features">Functies</a><a href="/nl/faq/">Veelgestelde vragen</a></nav>
     <nav aria-label="Juridisch"><h2>Juridisch</h2><a href="/nl/privacy/">Privacybeleid</a><a href="/nl/terms/">Gebruiksvoorwaarden</a></nav>
-    <nav aria-label="Taal"><h2>Taal</h2><a href="/nl/" aria-current="true">Nederlands</a><a href="/" hreflang="en" lang="en">English</a></nav>
+    <nav aria-label="Taal"><h2>Taal</h2><a href="/" hreflang="en" lang="en" data-setlang="en">English</a><a href="/nl/" hreflang="nl" lang="nl" data-setlang="nl" aria-current="true">Nederlands</a><a href="/de/" hreflang="de" lang="de" data-setlang="de">Deutsch (beta)</a><a href="/es/" hreflang="es" lang="es" data-setlang="es">Español (beta)</a><a href="/fr/" hreflang="fr" lang="fr" data-setlang="fr">Français (beta)</a></nav>
   </div>
   <p class="copy">© 2026 Panisto</p>
 </div></footer>

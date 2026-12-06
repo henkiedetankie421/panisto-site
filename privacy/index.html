@@ -3,11 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var L=["en","nl","de","es","fr"],K="panisto-lang",cur="en",s=null;
+try{s=localStorage.getItem(K)}catch(e){}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-setlang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-setlang"))}catch(e){}});
+var want=L.indexOf(s)>=0?s:null;
+if(!want&&cur==="en"){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+for(var i=0;i<n.length&&!want;i++){var c=String(n[i]).toLowerCase().split("-")[0];if(L.indexOf(c)>=0)want=c}}
+if(want&&want!==cur){var rest=location.pathname.replace(/^[/](nl|de|es|fr)(?=[/])/,"");
+location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}})();</script>
 <title>Privacy policy · Panisto</title>
 <meta name="description" content="What Panisto stores, why, who else sees it, where it is kept (EU) and how you download or delete your data.">
 <link rel="canonical" href="https://panisto.app/privacy/">
 <link rel="alternate" hreflang="en" href="https://panisto.app/privacy/">
 <link rel="alternate" hreflang="nl" href="https://panisto.app/nl/privacy/">
+<link rel="alternate" hreflang="de" href="https://panisto.app/de/privacy/">
+<link rel="alternate" hreflang="es" href="https://panisto.app/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://panisto.app/fr/privacy/">
 <link rel="alternate" hreflang="x-default" href="https://panisto.app/privacy/">
 <meta name="theme-color" content="#0A3D2E">
 <meta property="og:title" content="Privacy policy · Panisto">
@@ -21,6 +32,9 @@
 <meta property="og:site_name" content="Panisto">
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Privacy policy · Panisto">
 <meta name="twitter:description" content="What Panisto stores, why, who else sees it, where it is kept (EU) and how you download or delete your data.">
@@ -39,13 +53,13 @@
 <header class="nav"><div class="wrap nav-in">
   <a class="brand" href="/" aria-label="Panisto, Home"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
   <nav class="nav-links" aria-label="Main"><a href="/">Home</a><a href="/faq/">FAQ</a><a href="/privacy/" aria-current="page">Privacy policy</a><a href="/terms/">Terms of use</a></nav>
-  <div class="lang-switch" role="group" aria-label="Language"><span class="on" aria-current="true">EN</span><a href="/nl/privacy/" hreflang="nl" lang="nl" aria-label="Nederlands">NL</a></div>
+  <div class="lang-switch" role="group" aria-label="Language"><span class="on" aria-current="true">EN</span><a href="/nl/privacy/" hreflang="nl" lang="nl" data-setlang="nl" aria-label="Nederlands">NL</a><a href="/de/privacy/" hreflang="de" lang="de" data-setlang="de" aria-label="Deutsch">DE</a><a href="/es/privacy/" hreflang="es" lang="es" data-setlang="es" aria-label="Español">ES</a><a href="/fr/privacy/" hreflang="fr" lang="fr" data-setlang="fr" aria-label="Français">FR</a></div>
 </div></header>
 <main id="main">
 <section class="doc-head"><div class="wrap">
   <p class="crumbs"><a href="/">Panisto</a><span>/</span>Privacy policy</p>
   <h1>Privacy policy</h1>
-  <p class="chip"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="m9 15 2 2 4-4"/></svg>Last updated: 4 December 2026</p>
+  <p class="chip"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="m9 15 2 2 4-4"/></svg>Last updated: 6 December 2026</p>
   <p class="doc-intro">Panisto is a shared household app for recipes, shopping lists, meal plans and loyalty cards. This policy explains what we store, why, who else sees it, and how you stay in control.</p>
 </div></section>
 <div class="wrap doc-grid">
@@ -56,7 +70,7 @@
     <section id="who-is-responsible"><h2><span class="n">01</span>Who is responsible</h2><p>The developer of Panisto is responsible for your data in Panisto.</p></section>
     <section id="what-we-store"><h2><span class="n">02</span>What we store</h2><ul><li>Account: your email address, your sign-in (a password stored only as a secure hash) and the first name you choose.</li><li>Sign in with Google (optional): Google shares your email address, name and profile picture link with us. We use them only to create and sign in to your account. We never see your Google password or anything else in your Google account.</li><li>Household content: recipes, shopping lists and items, meal plans, collections, pantry staples, store routes, and notes and ratings.</li><li>People at the table: names, portion size, diet, allergies and dislikes that you enter. Allergies and diets can be health-related, so they are stored only because you enter them, and only to warn you about recipes and to size portions.</li><li>Loyalty cards: store name, colour and the barcode number you scan or type.</li><li>Activity: who added or ticked an item, votes on meals, and when you cooked a recipe, so your household can see who did what.</li><li>Crash reports (optional): the screen you were on, the technical error, the app version and platform. No recipes, lists or names. You can switch this off in Settings &gt; Account.</li></ul></section>
     <section id="why-we-use-it"><h2><span class="n">03</span>Why we use it</h2><ul><li>To run the app for you and your household (this is the agreement you enter into by creating an account).</li><li>To keep the app working and fix crashes (our legitimate interest; you can opt out).</li><li>We do not show ads, we do not sell your data and we do not track you across other apps or websites.</li></ul></section>
-    <section id="who-else-is-involved"><h2><span class="n">04</span>Who else is involved</h2><ul><li>Your household: everyone in a household sees its recipes, lists, plans, cards and the people at the table. They see your first name next to what you add.</li><li>Supabase hosts the database and sign-in on servers in Frankfurt, Germany (EU).</li><li>Google: only if you choose Continue with Google, to confirm who you are.</li><li>Resend sends account emails (confirming your address, resetting your password) from servers in Ireland (EU). It receives your email address and the message.</li><li>AI model provider (via OpenRouter): when you import a recipe from a link, text or photo, the recipe content you chose is sent to an AI model to turn it into a clean recipe. New ingredient names you type are also sent so they can be translated once for everyone. Your name and email are not sent.</li><li>Open Food Facts: when you scan a product barcode, the barcode number is looked up there. Nothing else is sent.</li></ul></section>
+    <section id="who-else-is-involved"><h2><span class="n">04</span>Who else is involved</h2><ul><li>Your household: everyone in a household sees its recipes, lists, plans, cards and the people at the table. They see your first name next to what you add.</li><li>Supabase hosts the database and sign-in on servers in Frankfurt, Germany (EU).</li><li>Google: only if you choose Continue with Google, to confirm who you are.</li><li>Resend sends account emails (confirming your address, resetting your password) from servers in Ireland (EU). It receives your email address and the message.</li><li>AI model provider (via OpenRouter): when you import a recipe from a link, text or photo, the recipe content you chose is sent to an AI model to turn it into a clean recipe. New ingredient names you type are also sent so they can be translated once for everyone. When you open a recipe written in another language, its text is sent to be translated. Your name and email are not sent.</li><li>Open Food Facts: when you scan a product barcode, the barcode number is looked up there. Nothing else is sent.</li></ul></section>
     <section id="how-long-we-keep-it"><h2><span class="n">05</span>How long we keep it</h2><ul><li>Until you delete it. Deleting a recipe, list or card removes it. Deleting your account (Settings &gt; Account &gt; Delete my account) removes your login and your personal data immediately.</li><li>Households with no one else in them are deleted with their content. In a shared household, recipes, lists and cards stay for the others, without your name attached, and ownership passes to the longest-standing member.</li></ul></section>
     <section id="your-rights"><h2><span class="n">06</span>Your rights</h2><ul><li>Access and portability: Settings &gt; Account &gt; Download my data gives you a copy as a file.</li><li>Correction: you can edit everything in the app, including your name.</li><li>Deletion: Settings &gt; Account &gt; Delete my account.</li><li>You can also object to or restrict processing, or complain to your data protection authority (in the Netherlands: Autoriteit Persoonsgegevens).</li></ul></section>
     <section id="security"><h2><span class="n">07</span>Security</h2><p>Data travels over encrypted connections and is protected by per-household access rules in the database, so a household only ever sees its own data.</p></section>
@@ -75,7 +89,7 @@
     </div>
     <nav aria-label="Product"><h2>Product</h2><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/faq/">FAQ</a></nav>
     <nav aria-label="Legal"><h2>Legal</h2><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a></nav>
-    <nav aria-label="Language"><h2>Language</h2><a href="/privacy/" aria-current="true">English</a><a href="/nl/privacy/" hreflang="nl" lang="nl">Nederlands</a></nav>
+    <nav aria-label="Language"><h2>Language</h2><a href="/privacy/" hreflang="en" lang="en" data-setlang="en" aria-current="true">English</a><a href="/nl/privacy/" hreflang="nl" lang="nl" data-setlang="nl">Nederlands</a><a href="/de/privacy/" hreflang="de" lang="de" data-setlang="de">Deutsch (beta)</a><a href="/es/privacy/" hreflang="es" lang="es" data-setlang="es">Español (beta)</a><a href="/fr/privacy/" hreflang="fr" lang="fr" data-setlang="fr">Français (beta)</a></nav>
   </div>
   <p class="copy">© 2026 Panisto</p>
 </div></footer>

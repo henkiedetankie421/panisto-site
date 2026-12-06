@@ -52,7 +52,7 @@ p { text-wrap: pretty; }
 .nav-links a { color: var(--muted); text-decoration: none; font-weight: 500; font-size: 15px; padding: 8px 12px; border-radius: 999px; transition: background .15s, color .15s; }
 .nav-links a:hover, .nav-links a[aria-current] { color: var(--fg); background: var(--surface-2); }
 .lang-switch { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); font-size: 13px; font-weight: 700; letter-spacing: .04em; }
-.lang-switch > * { padding: 6px 11px; border-radius: 999px; text-decoration: none; color: var(--muted); min-width: 40px; text-align: center; }
+.lang-switch > * { padding: 6px 9px; border-radius: 999px; text-decoration: none; color: var(--muted); min-width: 34px; text-align: center; }
 .lang-switch .on { background: var(--surface); color: var(--fg); box-shadow: var(--shadow-sm); }
 .lang-switch a:hover { color: var(--fg); }
 @media (max-width: 760px) { .nav-links { display: none; } .lang-switch { margin-left: auto; } }

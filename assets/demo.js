@@ -6,14 +6,14 @@
   var dataEl = document.getElementById("demo-i18n");
   if (!root || !dataEl) return;
   var T = JSON.parse(dataEl.textContent);
-  var lang = document.documentElement.lang === "nl" ? "nl" : "en";
+  var lang = ["nl", "de", "es", "fr"].indexOf(document.documentElement.lang) >= 0 ? document.documentElement.lang : "en";
   var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // [en, nl, quantity for base servings, unit, aisle, allergen]
   var RECIPES = {
     reel: {
       url: "instagram.com/reel/crispy-gnocchi-traybake", emoji: "🍅", tile: "#FDE8E4", base: 4, prep: 10, cook: 30, source: "Instagram",
-      title: { en: "Crispy gnocchi traybake", nl: "Krokante gnocchi uit de oven" },
+      title: { en: "Crispy gnocchi traybake", nl: "Krokante gnocchi uit de oven", de: "Knusprige Gnocchi vom Blech", es: "Ñoquis crujientes al horno", fr: "Gnocchis croustillants au four" },
       ing: [
         ["gnocchi", "gnocchi", 800, "g", "pantry"], ["cherry tomatoes", "cherrytomaten", 400, "g", "produce"],
         ["red onion", "rode ui", 1, "pc", "produce"], ["courgette", "courgette", 1, "pc", "produce"],
@@ -23,7 +23,7 @@
     },
     link: {
       url: "example.com/recipes/lemon-chicken-orzo", emoji: "🍋", tile: "#FDF1D8", base: 4, prep: 10, cook: 25, source: "example.com",
-      title: { en: "Lemon chicken orzo", nl: "Citroenkip met orzo" },
+      title: { en: "Lemon chicken orzo", nl: "Citroenkip met orzo", de: "Zitronen-Hähnchen mit Orzo", es: "Orzo con pollo al limón", fr: "Orzo au poulet citronné" },
       ing: [
         ["chicken thighs", "kippendijen", 500, "g", "meat"], ["orzo", "orzo", 300, "g", "pantry"],
         ["lemon", "citroen", 1, "pc", "produce"], ["garlic cloves", "teentjes knoflook", 3, "pc", "produce"],
@@ -32,6 +32,16 @@
       ],
     },
   };
+  // Ingredient names in German, Spanish and French, by their English name.
+  var MORE = {
+    de: { "gnocchi": "Gnocchi", "cherry tomatoes": "Kirschtomaten", "red onion": "rote Zwiebel", "courgette": "Zucchini", "olive oil": "Olivenöl", "mozzarella": "Mozzarella", "basil": "Basilikum",
+      "chicken thighs": "Hähnchenschenkel", "orzo": "Orzo", "lemon": "Zitrone", "garlic cloves": "Knoblauchzehen", "chicken stock": "Hühnerbrühe", "spinach": "Spinat", "parmesan": "Parmesan" },
+    es: { "gnocchi": "ñoquis", "cherry tomatoes": "tomates cherry", "red onion": "cebolla morada", "courgette": "calabacín", "olive oil": "aceite de oliva", "mozzarella": "mozzarella", "basil": "albahaca",
+      "chicken thighs": "contramuslos de pollo", "orzo": "orzo", "lemon": "limón", "garlic cloves": "dientes de ajo", "chicken stock": "caldo de pollo", "spinach": "espinacas", "parmesan": "parmesano" },
+    fr: { "gnocchi": "gnocchis", "cherry tomatoes": "tomates cerises", "red onion": "oignon rouge", "courgette": "courgette", "olive oil": "huile d’olive", "mozzarella": "mozzarella", "basil": "basilic",
+      "chicken thighs": "hauts de cuisse de poulet", "orzo": "orzo", "lemon": "citron", "garlic cloves": "gousses d’ail", "chicken stock": "bouillon de volaille", "spinach": "épinards", "parmesan": "parmesan" },
+  };
+  var nameOf = function (g) { return lang === "nl" ? g[1] : lang === "en" ? g[0] : (MORE[lang][g[0]] || g[0]); };
   var AISLES = ["produce", "meat", "dairy", "pantry"];
 
   var state = { pick: null, servings: 4, list: [], busy: false };
@@ -101,7 +111,7 @@
     r.ing.forEach(function (g) {
       var li = el("li", g[5] ? "warn" : "");
       li.appendChild(el("span", "qty", fmt(g[2] * state.servings / r.base, g[3])));
-      var name = el("span", "nm", cap(lang === "nl" ? g[1] : g[0]));
+      var name = el("span", "nm", cap(nameOf(g)));
       if (g[5]) { flagged++; name.appendChild(el("small", "", T.allergy)); }
       li.appendChild(name);
       ul.appendChild(li);
@@ -121,7 +131,7 @@
   $("[data-add]").addEventListener("click", function () {
     var r = RECIPES[state.pick];
     r.ing.forEach(function (g) {
-      var q = g[2] * state.servings / r.base, name = cap(lang === "nl" ? g[1] : g[0]);
+      var q = g[2] * state.servings / r.base, name = cap(nameOf(g));
       var have = state.list.filter(function (x) { return x.name === name && x.unit === g[3] && !x.done; })[0];
       if (have) have.q += q; else state.list.push({ name: name, q: q, unit: g[3], aisle: g[4], done: false });
     });
