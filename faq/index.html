@@ -3,14 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>(function(){var L=["en","nl","de","es","fr"],K="panisto-lang",cur="en",s=null;
-try{s=localStorage.getItem(K)}catch(e){}
-document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-setlang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-setlang"))}catch(e){}});
+<script>(function(){var L=["en","nl","de","es","fr"],S={"en":["This page is also in English.","Switch to English","Close"],"nl":["Deze pagina is ook in het Nederlands.","Naar Nederlands","Sluiten"],"de":["Diese Seite gibt es auch auf Deutsch.","Auf Deutsch lesen","Schließen"],"es":["Esta página también está en español.","Ver en español","Cerrar"],"fr":["Cette page existe aussi en français.","Voir en français","Fermer"]},K="panisto-lang",cur="en";
+function save(v){try{localStorage.setItem(K,v)}catch(e){}}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-setlang]");if(a)save(a.getAttribute("data-setlang"))});
+document.addEventListener("DOMContentLoaded",function(){var s=null;try{s=localStorage.getItem(K)}catch(e){}
 var want=L.indexOf(s)>=0?s:null;
-if(!want&&cur==="en"){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+if(!want){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
 for(var i=0;i<n.length&&!want;i++){var c=String(n[i]).toLowerCase().split("-")[0];if(L.indexOf(c)>=0)want=c}}
-if(want&&want!==cur){var rest=location.pathname.replace(/^[/](nl|de|es|fr)(?=[/])/,"");
-location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}})();</script>
+var alt=want&&want!==cur&&document.querySelector('link[rel="alternate"][hreflang="'+want+'"]');if(!alt)return;
+var t=S[want],u=new URL(alt.href),bar=document.createElement("div");bar.className="lang-suggest";bar.lang=want;bar.setAttribute("role","region");bar.setAttribute("aria-label",t[1]);
+var p=document.createElement("p");p.textContent=t[0];var a=document.createElement("a");a.href=u.pathname+location.hash;a.textContent=t[1];a.setAttribute("data-setlang",want);a.hreflang=want;
+var x=document.createElement("button");x.type="button";x.setAttribute("aria-label",t[2]);x.textContent="×";x.onclick=function(){save(cur);bar.remove()};
+bar.append(p,a,x);document.body.append(bar)})})();</script>
 <title>Frequently asked questions · Panisto</title>
 <meta name="description" content="Answers about Panisto: sharing with your household, importing recipes, allergies, privacy and when it comes to Google Play.">
 <link rel="canonical" href="https://panisto.app/faq/">
@@ -40,9 +44,11 @@ location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}}
 <meta name="twitter:description" content="Answers about Panisto: sharing with your household, importing recipes, allergies, privacy and when it comes to Google Play.">
 <meta name="twitter:image" content="https://panisto.app/assets/og-en.png">
 <meta name="twitter:image:alt" content="The Panisto logo, a skillet, next to the words: Recipes and groceries, shared with your household.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What is Panisto?","acceptedAnswer":{"@type":"Answer","text":"Panisto is an Android app for households that cook together. You save recipes, plan the week's dinners and share one shopping list that everyone can add to and tick off, with each person's allergies and diets taken into account."}},{"@type":"Question","name":"When can I download Panisto?","acceptedAnswer":{"@type":"Answer","text":"Panisto is being tested on Android right now. It will be available on Google Play soon."}},{"@type":"Question","name":"Can I share Panisto with my partner, family or housemates?","acceptedAnswer":{"@type":"Answer","text":"Yes. Create a household and share its invite code. Everyone in the household sees the same recipes, week plan and shopping lists, and changes show up live on every phone. You can also be in more than one household and switch between them."}},{"@type":"Question","name":"How does importing a recipe work?","acceptedAnswer":{"@type":"Answer","text":"Share or paste a link from a recipe website, or from an Instagram, TikTok or YouTube post, or take a photo of a cookbook page. Panisto uses AI to turn it into a clean recipe with ingredients, amounts and steps. AI can make mistakes, so check the recipe before you cook or shop."}},{"@type":"Question","name":"How does Panisto deal with allergies and diets?","acceptedAnswer":{"@type":"Answer","text":"Add the people at your table with their allergies, diet and the things they don't like. Panisto warns you when a recipe contains something that isn't right for someone and suggests swaps. It is an aid, not a guarantee: always read the product label, especially with severe allergies."}},{"@type":"Question","name":"Does the shopping list follow my supermarket?","acceptedAnswer":{"@type":"Answer","text":"Items are grouped by aisle. You can put the aisles in the order of your own shop and save that as a store route to reuse on any list."}},{"@type":"Question","name":"Does Panisto work without internet?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your data is kept on your phone, so you can add and tick off items without a connection. Changes sync when you are back online."}},{"@type":"Question","name":"Which languages does Panisto support?","acceptedAnswer":{"@type":"Answer","text":"English, Dutch, German, Spanish and French (German, Spanish and French are in beta). Everything in the app follows the language you pick, and a recipe written in another language is shown translated into yours, with the original one tap away."}},{"@type":"Question","name":"Where is my data stored, and who can see it?","acceptedAnswer":{"@type":"Answer","text":"Your data is stored in the EU (Frankfurt, Germany). Only the people in your household can see your household's recipes and lists. We do not show ads, we do not sell your data and we do not track you across other apps or websites. Read the privacy policy for the details."}},{"@type":"Question","name":"How do I download or delete my data?","acceptedAnswer":{"@type":"Answer","text":"In the app, go to Settings > Account. Download my data gives you a copy as a file, and Delete my account removes your login and personal data immediately."}}]}</script>
+
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -63,7 +69,7 @@ location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}}
 </div></section>
 <div class="wrap faq">
   <details open><summary><h2>What is Panisto?</h2><span class="chev" aria-hidden="true"></span></summary><p>Panisto is an Android app for households that cook together. You save recipes, plan the week's dinners and share one shopping list that everyone can add to and tick off, with each person's allergies and diets taken into account.</p></details>
-  <details><summary><h2>When can I download Panisto?</h2><span class="chev" aria-hidden="true"></span></summary><p>Panisto is being tested on Android right now. It will be available on Google Play soon.</p></details>
+  <details><summary><h2>Is Panisto on Android and iPhone, and what does it cost?</h2><span class="chev" aria-hidden="true"></span></summary><p>Panisto is an Android app and is being tested right now; it comes to Google Play soon. There is no iPhone version yet. Panisto is free while it is in testing.</p></details>
   <details><summary><h2>Can I share Panisto with my partner, family or housemates?</h2><span class="chev" aria-hidden="true"></span></summary><p>Yes. Create a household and share its invite code. Everyone in the household sees the same recipes, week plan and shopping lists, and changes show up live on every phone. You can also be in more than one household and switch between them.</p></details>
   <details><summary><h2>How does importing a recipe work?</h2><span class="chev" aria-hidden="true"></span></summary><p>Share or paste a link from a recipe website, or from an Instagram, TikTok or YouTube post, or take a photo of a cookbook page. Panisto uses AI to turn it into a clean recipe with ingredients, amounts and steps. AI can make mistakes, so check the recipe before you cook or shop.</p></details>
   <details><summary><h2>How does Panisto deal with allergies and diets?</h2><span class="chev" aria-hidden="true"></span></summary><p>Add the people at your table with their allergies, diet and the things they don't like. Panisto warns you when a recipe contains something that isn't right for someone and suggests swaps. It is an aid, not a guarantee: always read the product label, especially with severe allergies.</p></details>

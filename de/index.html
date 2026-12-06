@@ -3,16 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>(function(){var L=["en","nl","de","es","fr"],K="panisto-lang",cur="de",s=null;
-try{s=localStorage.getItem(K)}catch(e){}
-document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-setlang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-setlang"))}catch(e){}});
+<script>(function(){var L=["en","nl","de","es","fr"],S={"en":["This page is also in English.","Switch to English","Close"],"nl":["Deze pagina is ook in het Nederlands.","Naar Nederlands","Sluiten"],"de":["Diese Seite gibt es auch auf Deutsch.","Auf Deutsch lesen","Schließen"],"es":["Esta página también está en español.","Ver en español","Cerrar"],"fr":["Cette page existe aussi en français.","Voir en français","Fermer"]},K="panisto-lang",cur="de";
+function save(v){try{localStorage.setItem(K,v)}catch(e){}}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-setlang]");if(a)save(a.getAttribute("data-setlang"))});
+document.addEventListener("DOMContentLoaded",function(){var s=null;try{s=localStorage.getItem(K)}catch(e){}
 var want=L.indexOf(s)>=0?s:null;
-if(!want&&cur==="en"){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+if(!want){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
 for(var i=0;i<n.length&&!want;i++){var c=String(n[i]).toLowerCase().split("-")[0];if(L.indexOf(c)>=0)want=c}}
-if(want&&want!==cur){var rest=location.pathname.replace(/^[/](nl|de|es|fr)(?=[/])/,"");
-location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}})();</script>
-<title>Panisto: Rezepte und Einkäufe, geteilt mit deinem Haushalt</title>
-<meta name="description" content="Panisto ist eine Haushalts-App für Rezepte, Wochenpläne und eine gemeinsame Einkaufsliste, mit Allergien und Ernährungsweisen für alle am Tisch.">
+var alt=want&&want!==cur&&document.querySelector('link[rel="alternate"][hreflang="'+want+'"]');if(!alt)return;
+var t=S[want],u=new URL(alt.href),bar=document.createElement("div");bar.className="lang-suggest";bar.lang=want;bar.setAttribute("role","region");bar.setAttribute("aria-label",t[1]);
+var p=document.createElement("p");p.textContent=t[0];var a=document.createElement("a");a.href=u.pathname+location.hash;a.textContent=t[1];a.setAttribute("data-setlang",want);a.hreflang=want;
+var x=document.createElement("button");x.type="button";x.setAttribute("aria-label",t[2]);x.textContent="×";x.onclick=function(){save(cur);bar.remove()};
+bar.append(p,a,x);document.body.append(bar)})})();</script>
+<title>Panisto — Essensplaner &amp; Gemeinsame Einkaufsliste App</title>
+<meta name="description" content="Plane die Abendessen der Woche gemeinsam, teile eine synchrone Einkaufsliste und koche mit Blick auf jede Allergie. Ohne Werbung, Daten in der EU.">
 <link rel="canonical" href="https://panisto.app/de/">
 <link rel="alternate" hreflang="en" href="https://panisto.app/">
 <link rel="alternate" hreflang="nl" href="https://panisto.app/nl/">
@@ -21,10 +25,10 @@ location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}}
 <link rel="alternate" hreflang="fr" href="https://panisto.app/fr/">
 <link rel="alternate" hreflang="x-default" href="https://panisto.app/">
 <meta name="theme-color" content="#0A3D2E">
-<meta property="og:title" content="Panisto: Rezepte und Einkäufe, geteilt mit deinem Haushalt">
-<meta property="og:description" content="Panisto ist eine Haushalts-App für Rezepte, Wochenpläne und eine gemeinsame Einkaufsliste, mit Allergien und Ernährungsweisen für alle am Tisch.">
+<meta property="og:title" content="Panisto — Essensplaner &amp; Gemeinsame Einkaufsliste App">
+<meta property="og:description" content="Plane die Abendessen der Woche gemeinsam, teile eine synchrone Einkaufsliste und koche mit Blick auf jede Allergie. Ohne Werbung, Daten in der EU.">
 <meta property="og:url" content="https://panisto.app/de/">
-<meta property="og:image" content="https://panisto.app/assets/og-en.png">
+<meta property="og:image" content="https://panisto.app/assets/og-de.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Das Panisto-Logo, eine Pfanne, neben den Worten: Rezepte und Einkäufe, geteilt mit deinem Haushalt.">
@@ -36,15 +40,17 @@ location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}}
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Panisto: Rezepte und Einkäufe, geteilt mit deinem Haushalt">
-<meta name="twitter:description" content="Panisto ist eine Haushalts-App für Rezepte, Wochenpläne und eine gemeinsame Einkaufsliste, mit Allergien und Ernährungsweisen für alle am Tisch.">
-<meta name="twitter:image" content="https://panisto.app/assets/og-en.png">
+<meta name="twitter:title" content="Panisto — Essensplaner &amp; Gemeinsame Einkaufsliste App">
+<meta name="twitter:description" content="Plane die Abendessen der Woche gemeinsam, teile eine synchrone Einkaufsliste und koche mit Blick auf jede Allergie. Ohne Werbung, Daten in der EU.">
+<meta name="twitter:image" content="https://panisto.app/assets/og-de.png">
 <meta name="twitter:image:alt" content="Das Panisto-Logo, eine Pfanne, neben den Worten: Rezepte und Einkäufe, geteilt mit deinem Haushalt.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://panisto.app/#org","name":"Panisto","url":"https://panisto.app/","logo":"https://panisto.app/assets/icon-512.png"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://panisto.app/#website","name":"Panisto","url":"https://panisto.app/","inLanguage":["en","nl","de","es","fr"],"publisher":{"@id":"https://panisto.app/#org"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","@id":"https://panisto.app/#app","name":"Panisto","operatingSystem":"Android","applicationCategory":"LifestyleApplication","description":"Panisto ist eine Haushalts-App für Rezepte, Wochenpläne und eine gemeinsame Einkaufsliste, mit Allergien und Ernährungsweisen für alle am Tisch.","url":"https://panisto.app/de/","image":"https://panisto.app/assets/icon-512.png","inLanguage":["en","nl","de","es","fr"],"publisher":{"@id":"https://panisto.app/#org"},"screenshot":["https://panisto.app/assets/screens/today-en.webp","https://panisto.app/assets/screens/recipe-en.webp","https://panisto.app/assets/screens/plan-en.webp","https://panisto.app/assets/screens/list-en.webp","https://panisto.app/assets/screens/cook-en.webp"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","@id":"https://panisto.app/#app","name":"Panisto","operatingSystem":"Android","applicationCategory":"LifestyleApplication","description":"Plane die Abendessen der Woche gemeinsam, teile eine synchrone Einkaufsliste und koche mit Blick auf jede Allergie. Ohne Werbung, Daten in der EU.","url":"https://panisto.app/de/","image":"https://panisto.app/assets/icon-512.png","inLanguage":"de","publisher":{"@id":"https://panisto.app/#org"},"screenshot":["https://panisto.app/assets/screens/today-en.webp","https://panisto.app/assets/screens/recipe-en.webp","https://panisto.app/assets/screens/plan-en.webp","https://panisto.app/assets/screens/list-en.webp","https://panisto.app/assets/screens/cook-en.webp"]}</script>
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -60,11 +66,11 @@ location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}}
 <main id="main">
 <section class="hero"><div class="wrap hero-in">
   <div class="hero-copy">
-    <p class="eyebrow"><span class="dot"></span>Für Haushalte, die zusammen kochen</p>
+    <p class="eyebrow"><span class="dot"></span>Essensplaner und gemeinsame Einkaufsliste</p>
     <h1>Essen geplant. <span class="accent">Gemeinsam.</span></h1>
     <p class="lead">Plane die Abendessen der Woche, mach daraus eine Einkaufsliste, die alle abhaken können, und koche mit jeder Allergie und jeder Ernährungsweise am Tisch im Blick.</p>
     <div class="ctas">
-      <span class="store" role="note"><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.8v16.4a1 1 0 0 0 1.5.9l14-8.2a1 1 0 0 0 0-1.8l-14-8.2A1 1 0 0 0 5 3.8z"/></svg><span><small>Android · jetzt im Test</small>Bald bei Google Play</span></span>
+      <a class="store" href="#get"><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.8v16.4a1 1 0 0 0 1.5.9l14-8.2a1 1 0 0 0 0-1.8l-14-8.2A1 1 0 0 0 5 3.8z"/></svg><span><small>Android · jetzt im Test</small>Bald bei Google Play</span></a>
       <a class="ghost" href="#how">Sieh dir an, was es kann <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
     </div>
     <ul class="trust"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Keine Werbung</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Kein Tracking</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Daten in der EU</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>In 5 Sprachen</li></ul>
@@ -83,7 +89,7 @@ location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}}
     <p class="demo-note">Das ist eine Demo mit vorbereiteten Rezepten. Nichts, was du hier tust, wird irgendwohin geschickt.</p>
   </div>
   <div class="demo-device">
-    <figure class="phone demo-fallback" id="demo-fallback"><div class="screen soft"><div class="sbar" aria-hidden="true"><span class="clock">9:41</span><span class="cam"></span><span class="sys"><svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12" fill="currentColor"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0zM3.5 6.9a6.4 6.4 0 0 1 9 0l-1.5 1.5a4.3 4.3 0 0 0-6 0zM1.2 4.6a9.6 9.6 0 0 1 13.6 0l-1.5 1.5a7.5 7.5 0 0 0-10.6 0z"/></svg><svg viewBox="0 0 26 12" fill="none" stroke="currentColor"><rect x=".75" y=".75" width="21.5" height="10.5" rx="3"/><rect x="2.6" y="2.6" width="15" height="6.8" rx="1.6" fill="currentColor" stroke="none"/><path d="M24.5 4.2v3.6" stroke-width="1.6" stroke-linecap="round"/></svg></span></div><div class="vp"><img src="/assets/screens/list-en.webp" alt="" width="1080" height="2340" loading="lazy"></div><div class="gbar" aria-hidden="true"><span></span></div></div></figure>
+    <figure class="phone demo-fallback" id="demo-fallback"><div class="screen soft"><div class="sbar" aria-hidden="true"><span class="clock">9:41</span><span class="cam"></span><span class="sys"><svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12" fill="currentColor"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0zM3.5 6.9a6.4 6.4 0 0 1 9 0l-1.5 1.5a4.3 4.3 0 0 0-6 0zM1.2 4.6a9.6 9.6 0 0 1 13.6 0l-1.5 1.5a7.5 7.5 0 0 0-10.6 0z"/></svg><svg viewBox="0 0 26 12" fill="none" stroke="currentColor"><rect x=".75" y=".75" width="21.5" height="10.5" rx="3"/><rect x="2.6" y="2.6" width="15" height="6.8" rx="1.6" fill="currentColor" stroke="none"/><path d="M24.5 4.2v3.6" stroke-width="1.6" stroke-linecap="round"/></svg></span></div><div class="vp"><img src="/assets/screens/list-en.webp" alt="Die gemeinsame Einkaufsliste in Panisto, nach Gängen sortiert" width="1080" height="2340" loading="lazy"></div><div class="gbar" aria-hidden="true"><span></span></div></div></figure>
     <div class="app" id="demo" hidden>
       <div class="sbar" aria-hidden="true"><span class="clock">9:41</span><span class="cam"></span><span class="sys"><svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12" fill="currentColor"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0zM3.5 6.9a6.4 6.4 0 0 1 9 0l-1.5 1.5a4.3 4.3 0 0 0-6 0zM1.2 4.6a9.6 9.6 0 0 1 13.6 0l-1.5 1.5a7.5 7.5 0 0 0-10.6 0z"/></svg><svg viewBox="0 0 26 12" fill="none" stroke="currentColor"><rect x=".75" y=".75" width="21.5" height="10.5" rx="3"/><rect x="2.6" y="2.6" width="15" height="6.8" rx="1.6" fill="currentColor" stroke="none"/><path d="M24.5 4.2v3.6" stroke-width="1.6" stroke-linecap="round"/></svg></span></div>
       <p class="sr-only" aria-live="polite" data-status></p>
@@ -123,7 +129,7 @@ location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}}
 </div></section>
 
 <section class="section" id="how" aria-labelledby="how-h"><div class="wrap">
-  <div class="sec-head"><h2 id="how-h">Vom Rezept auf den Teller</h2><p>Vier Schritte, live geteilt mit allen in deinem Haushalt.</p></div>
+  <div class="sec-head"><h2 id="how-h">Der Wochenplan fürs Essen, für den ganzen Haushalt</h2><p>Vier Schritte, live geteilt mit allen in deinem Haushalt.</p></div>
   <ol class="steps">
     <li class="step reveal"><div class="step-copy"><span class="num">SCHRITT 1</span><h3>Rezepte speichern</h3><p>Von einer Website, einem Social-Video oder einem Foto einer Kochbuchseite.</p></div><figure class="shot"><div class="screen"><div class="sbar" aria-hidden="true"><span class="clock">9:41</span><span class="cam"></span><span class="sys"><svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12" fill="currentColor"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0zM3.5 6.9a6.4 6.4 0 0 1 9 0l-1.5 1.5a4.3 4.3 0 0 0-6 0zM1.2 4.6a9.6 9.6 0 0 1 13.6 0l-1.5 1.5a7.5 7.5 0 0 0-10.6 0z"/></svg><svg viewBox="0 0 26 12" fill="none" stroke="currentColor"><rect x=".75" y=".75" width="21.5" height="10.5" rx="3"/><rect x="2.6" y="2.6" width="15" height="6.8" rx="1.6" fill="currentColor" stroke="none"/><path d="M24.5 4.2v3.6" stroke-width="1.6" stroke-linecap="round"/></svg></span></div><div class="vp"><img src="/assets/screens/recipe-en.webp" alt="Ein Rezept in Panisto mit Zutaten für 4 Portionen" width="1080" height="2340" loading="lazy" decoding="async"></div></div></figure></li>
     <li class="step reveal"><div class="step-copy"><span class="num">SCHRITT 2</span><h3>Die Woche planen</h3><p>Wähle Abendessen für jeden Tag. Die Mengen passen sich an, je nachdem, wer mitisst.</p></div><figure class="shot"><div class="screen"><div class="sbar" aria-hidden="true"><span class="clock">9:41</span><span class="cam"></span><span class="sys"><svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12" fill="currentColor"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0zM3.5 6.9a6.4 6.4 0 0 1 9 0l-1.5 1.5a4.3 4.3 0 0 0-6 0zM1.2 4.6a9.6 9.6 0 0 1 13.6 0l-1.5 1.5a7.5 7.5 0 0 0-10.6 0z"/></svg><svg viewBox="0 0 26 12" fill="none" stroke="currentColor"><rect x=".75" y=".75" width="21.5" height="10.5" rx="3"/><rect x="2.6" y="2.6" width="15" height="6.8" rx="1.6" fill="currentColor" stroke="none"/><path d="M24.5 4.2v3.6" stroke-width="1.6" stroke-linecap="round"/></svg></span></div><div class="vp"><img src="/assets/screens/plan-en.webp" alt="Der Wochenplan mit dem heutigen Abendessen" width="1080" height="2340" loading="lazy" decoding="async"></div></div></figure></li>
@@ -133,7 +139,7 @@ location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}}
 </div></section>
 
 <section class="section alt" id="features" aria-labelledby="feat-h"><div class="wrap">
-  <div class="sec-head"><h2 id="feat-h">Alles, was deine Küche braucht</h2><p>Für echte Haushalte gemacht: volle Wochenabende, wählerische Esser und Allergien inklusive.</p></div>
+  <div class="sec-head"><h2 id="feat-h">Eine gemeinsame Einkaufsliste, Rezepte mit Blick auf Allergien</h2><p>Für echte Haushalte gemacht: volle Wochenabende, wählerische Esser und Allergien inklusive.</p></div>
   <ul class="bento">
     <li class="feat reveal big"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.2L21 7.5H6"/></svg></span><h3>Eine gemeinsame Liste</h3><p>Alle fügen Artikel hinzu und haken sie live ab. Artikel sind nach Regal sortiert, in der Reihenfolge deines Ladens.</p></li>
     <li class="feat reveal big"><span class="tile"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.5"/></svg></span><h3>Sicher für alle am Tisch</h3><p>Trage pro Person Allergien, Ernährungsweisen und Abneigungen ein. Panisto markiert Rezepte, die eine Änderung brauchen, und schlägt Alternativen vor. Lies trotzdem immer das Etikett.</p></li>
@@ -147,7 +153,7 @@ location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}}
 <section class="section" id="privacy" aria-labelledby="priv-h"><div class="wrap">
   <div class="promise reveal">
     <div class="promise-copy">
-      <h2 id="priv-h">Deine Küche, nicht unser Geschäft</h2>
+      <h2 id="priv-h">Für Privatsphäre gebaut, gehostet in der EU</h2>
       <p>Deine Rezepte, deine Listen und die Menschen an deinem Tisch gehören dir. Wir halten sie nur sicher.</p>
       <a class="link-arrow" href="/de/privacy/">Datenschutzerklärung lesen <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
@@ -155,11 +161,24 @@ location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}}
   </div>
 </div></section>
 
-<section class="section cta-sec" aria-labelledby="cta-h"><div class="wrap">
+<section class="section" id="faq" aria-labelledby="faq-h"><div class="wrap">
+  <div class="sec-head"><h2 id="faq-h">Fragen zu Panisto</h2></div>
+  <div class="faq home-faq">
+    <details><summary><h3>Kann ich Panisto mit Partner, Familie oder Mitbewohnern teilen?</h3><span class="chev" aria-hidden="true"></span></summary><p>Ja. Erstelle einen Haushalt und teile seinen Einladungscode. Alle im Haushalt sehen dieselben Rezepte, denselben Wochenplan und dieselben Einkaufslisten, und Änderungen erscheinen sofort auf jedem Handy. Du kannst auch in mehreren Haushalten sein und zwischen ihnen wechseln.</p></details>
+    <details><summary><h3>Wie geht Panisto mit Allergien und Ernährungsweisen um?</h3><span class="chev" aria-hidden="true"></span></summary><p>Füge die Personen am Tisch mit ihren Allergien, ihrer Ernährungsweise und dem, was sie nicht mögen, hinzu. Panisto warnt, wenn ein Rezept etwas enthält, das für jemanden nicht passt, und schlägt Alternativen vor. Es ist eine Hilfe, keine Garantie: Lies immer das Etikett, besonders bei schweren Allergien.</p></details>
+    <details><summary><h3>Wie funktioniert das Importieren eines Rezepts?</h3><span class="chev" aria-hidden="true"></span></summary><p>Teile oder füge einen Link von einer Rezeptseite oder von einem Post auf Instagram, TikTok oder YouTube ein, oder fotografiere eine Kochbuchseite. Panisto macht daraus mit KI ein sauberes Rezept mit Zutaten, Mengen und Schritten. KI kann Fehler machen, also prüfe das Rezept, bevor du kochst oder einkaufst.</p></details>
+    <details><summary><h3>Gibt es Panisto für Android und iPhone, und was kostet es?</h3><span class="chev" aria-hidden="true"></span></summary><p>Panisto ist eine Android-App und wird gerade getestet; bald gibt es sie bei Google Play. Eine iPhone-Version gibt es noch nicht. Während der Testphase ist Panisto kostenlos.</p></details>
+    <details><summary><h3>Wo werden meine Daten gespeichert und wer kann sie sehen?</h3><span class="chev" aria-hidden="true"></span></summary><p>Deine Daten liegen in der EU (Frankfurt, Deutschland). Nur die Personen in deinem Haushalt sehen seine Rezepte und Listen. Wir zeigen keine Werbung, verkaufen deine Daten nicht und verfolgen dich nicht über andere Apps oder Websites. Die Details stehen in der Datenschutzerklärung.</p></details>
+  </div>
+  <p class="faq-more"><a class="link-arrow" href="/de/faq/">Alle Fragen <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+</div></section>
+
+<section class="section cta-sec" id="get" aria-labelledby="cta-h"><div class="wrap">
   <div class="cta reveal">
     <img src="/assets/logo.svg" alt="" width="72" height="72">
     <h2 id="cta-h">Bald bei Google Play</h2>
     <p>Panisto wird gerade auf Android getestet. Der Eintrag im Play Store folgt bald.</p>
+    
   </div>
 </div></section>
 </main>

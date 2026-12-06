@@ -3,14 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>(function(){var L=["en","nl","de","es","fr"],K="panisto-lang",cur="nl",s=null;
-try{s=localStorage.getItem(K)}catch(e){}
-document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-setlang]");if(a)try{localStorage.setItem(K,a.getAttribute("data-setlang"))}catch(e){}});
+<script>(function(){var L=["en","nl","de","es","fr"],S={"en":["This page is also in English.","Switch to English","Close"],"nl":["Deze pagina is ook in het Nederlands.","Naar Nederlands","Sluiten"],"de":["Diese Seite gibt es auch auf Deutsch.","Auf Deutsch lesen","Schließen"],"es":["Esta página también está en español.","Ver en español","Cerrar"],"fr":["Cette page existe aussi en français.","Voir en français","Fermer"]},K="panisto-lang",cur="nl";
+function save(v){try{localStorage.setItem(K,v)}catch(e){}}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-setlang]");if(a)save(a.getAttribute("data-setlang"))});
+document.addEventListener("DOMContentLoaded",function(){var s=null;try{s=localStorage.getItem(K)}catch(e){}
 var want=L.indexOf(s)>=0?s:null;
-if(!want&&cur==="en"){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+if(!want){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
 for(var i=0;i<n.length&&!want;i++){var c=String(n[i]).toLowerCase().split("-")[0];if(L.indexOf(c)>=0)want=c}}
-if(want&&want!==cur){var rest=location.pathname.replace(/^[/](nl|de|es|fr)(?=[/])/,"");
-location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}})();</script>
+var alt=want&&want!==cur&&document.querySelector('link[rel="alternate"][hreflang="'+want+'"]');if(!alt)return;
+var t=S[want],u=new URL(alt.href),bar=document.createElement("div");bar.className="lang-suggest";bar.lang=want;bar.setAttribute("role","region");bar.setAttribute("aria-label",t[1]);
+var p=document.createElement("p");p.textContent=t[0];var a=document.createElement("a");a.href=u.pathname+location.hash;a.textContent=t[1];a.setAttribute("data-setlang",want);a.hreflang=want;
+var x=document.createElement("button");x.type="button";x.setAttribute("aria-label",t[2]);x.textContent="×";x.onclick=function(){save(cur);bar.remove()};
+bar.append(p,a,x);document.body.append(bar)})})();</script>
 <title>Veelgestelde vragen · Panisto</title>
 <meta name="description" content="Antwoorden over Panisto: delen met je huishouden, recepten importeren, allergieën, privacy en wanneer het in Google Play komt.">
 <link rel="canonical" href="https://panisto.app/nl/faq/">
@@ -40,9 +44,11 @@ location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}}
 <meta name="twitter:description" content="Antwoorden over Panisto: delen met je huishouden, recepten importeren, allergieën, privacy en wanneer het in Google Play komt.">
 <meta name="twitter:image" content="https://panisto.app/assets/og-nl.png">
 <meta name="twitter:image:alt" content="Het Panisto-logo, een koekenpan, naast de woorden: Recepten en boodschappen, gedeeld met je huishouden.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"nl","mainEntity":[{"@type":"Question","name":"Wat is Panisto?","acceptedAnswer":{"@type":"Answer","text":"Panisto is een Android-app voor huishoudens die samen koken. Je bewaart recepten, plant de maaltijden van de week en deelt één boodschappenlijst waar iedereen iets op kan zetten en kan afvinken, met de allergieën en diëten van iedereen aan tafel."}},{"@type":"Question","name":"Wanneer kan ik Panisto downloaden?","acceptedAnswer":{"@type":"Answer","text":"Panisto wordt nu getest op Android. De app komt binnenkort in Google Play."}},{"@type":"Question","name":"Kan ik Panisto delen met mijn partner, gezin of huisgenoten?","acceptedAnswer":{"@type":"Answer","text":"Ja. Maak een huishouden en deel de uitnodigingscode. Iedereen in het huishouden ziet dezelfde recepten, hetzelfde weekplan en dezelfde boodschappenlijsten, en wijzigingen verschijnen direct op elke telefoon. Je kunt ook in meerdere huishoudens zitten en daartussen wisselen."}},{"@type":"Question","name":"Hoe werkt een recept importeren?","acceptedAnswer":{"@type":"Answer","text":"Deel of plak een link van een receptsite, of van een post op Instagram, TikTok of YouTube, of maak een foto van een kookboekpagina. Panisto maakt er met AI een net recept van, met ingrediënten, hoeveelheden en stappen. AI kan fouten maken, dus controleer het recept voordat je kookt of boodschappen doet."}},{"@type":"Question","name":"Hoe gaat Panisto om met allergieën en diëten?","acceptedAnswer":{"@type":"Answer","text":"Voeg de mensen aan tafel toe met hun allergieën, dieet en wat ze niet lusten. Panisto waarschuwt als een recept iets bevat wat niet goed is voor iemand en stelt vervangers voor. Het is een hulpmiddel, geen garantie: lees altijd het etiket, zeker bij ernstige allergieën."}},{"@type":"Question","name":"Volgt de boodschappenlijst mijn supermarkt?","acceptedAnswer":{"@type":"Answer","text":"Items staan per schap. Je zet de schappen in de volgorde van jouw winkel en bewaart dat als winkelroute, die je op elke lijst opnieuw kunt gebruiken."}},{"@type":"Question","name":"Werkt Panisto zonder internet?","acceptedAnswer":{"@type":"Answer","text":"Ja. Je gegevens staan ook op je telefoon, dus je kunt items toevoegen en afvinken zonder verbinding. Wijzigingen worden gesynchroniseerd zodra je weer online bent."}},{"@type":"Question","name":"Welke talen spreekt Panisto?","acceptedAnswer":{"@type":"Answer","text":"Nederlands, Engels, Duits, Spaans en Frans (Duits, Spaans en Frans zijn nog in bèta). Alles in de app volgt de taal die je kiest, en een recept dat in een andere taal geschreven is, zie je vertaald in jouw taal, met het origineel één tik verderop."}},{"@type":"Question","name":"Waar worden mijn gegevens bewaard en wie kan ze zien?","acceptedAnswer":{"@type":"Answer","text":"Je gegevens staan in de EU (Frankfurt, Duitsland). Alleen de mensen in je huishouden zien de recepten en lijsten van dat huishouden. We tonen geen advertenties, verkopen je gegevens niet en volgen je niet in andere apps of websites. Lees het privacybeleid voor alle details."}},{"@type":"Question","name":"Hoe download of verwijder ik mijn gegevens?","acceptedAnswer":{"@type":"Answer","text":"Ga in de app naar Instellingen > Account. Download mijn gegevens geeft je een kopie als bestand, en Verwijder mijn account verwijdert je inlog en persoonlijke gegevens direct."}}]}</script>
+
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -63,7 +69,7 @@ location.replace((want==="en"?"":"/"+want)+rest+location.search+location.hash)}}
 </div></section>
 <div class="wrap faq">
   <details open><summary><h2>Wat is Panisto?</h2><span class="chev" aria-hidden="true"></span></summary><p>Panisto is een Android-app voor huishoudens die samen koken. Je bewaart recepten, plant de maaltijden van de week en deelt één boodschappenlijst waar iedereen iets op kan zetten en kan afvinken, met de allergieën en diëten van iedereen aan tafel.</p></details>
-  <details><summary><h2>Wanneer kan ik Panisto downloaden?</h2><span class="chev" aria-hidden="true"></span></summary><p>Panisto wordt nu getest op Android. De app komt binnenkort in Google Play.</p></details>
+  <details><summary><h2>Is Panisto er voor Android en iPhone, en wat kost het?</h2><span class="chev" aria-hidden="true"></span></summary><p>Panisto is een Android-app en wordt nu getest; de app komt binnenkort in Google Play. Een iPhone-versie is er nog niet. Tijdens de testfase is Panisto gratis.</p></details>
   <details><summary><h2>Kan ik Panisto delen met mijn partner, gezin of huisgenoten?</h2><span class="chev" aria-hidden="true"></span></summary><p>Ja. Maak een huishouden en deel de uitnodigingscode. Iedereen in het huishouden ziet dezelfde recepten, hetzelfde weekplan en dezelfde boodschappenlijsten, en wijzigingen verschijnen direct op elke telefoon. Je kunt ook in meerdere huishoudens zitten en daartussen wisselen.</p></details>
   <details><summary><h2>Hoe werkt een recept importeren?</h2><span class="chev" aria-hidden="true"></span></summary><p>Deel of plak een link van een receptsite, of van een post op Instagram, TikTok of YouTube, of maak een foto van een kookboekpagina. Panisto maakt er met AI een net recept van, met ingrediënten, hoeveelheden en stappen. AI kan fouten maken, dus controleer het recept voordat je kookt of boodschappen doet.</p></details>
   <details><summary><h2>Hoe gaat Panisto om met allergieën en diëten?</h2><span class="chev" aria-hidden="true"></span></summary><p>Voeg de mensen aan tafel toe met hun allergieën, dieet en wat ze niet lusten. Panisto waarschuwt als een recept iets bevat wat niet goed is voor iemand en stelt vervangers voor. Het is een hulpmiddel, geen garantie: lees altijd het etiket, zeker bij ernstige allergieën.</p></details>
