@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var L=["en","nl","de","es","fr"],S={"en":["This page is also in English.","Switch to English","Close"],"nl":["Deze pagina is ook in het Nederlands.","Naar Nederlands","Sluiten"],"de":["Diese Seite gibt es auch auf Deutsch.","Auf Deutsch lesen","Schließen"],"es":["Esta página también está en español.","Ver en español","Cerrar"],"fr":["Cette page existe aussi en français.","Voir en français","Fermer"]},K="panisto-lang",cur="de";
+function save(v){try{localStorage.setItem(K,v)}catch(e){}}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-setlang]");if(a)save(a.getAttribute("data-setlang"));
+document.querySelectorAll("details.lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false})});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lang-menu[open]").forEach(function(d){d.open=false;d.querySelector("summary").focus()})});
+document.addEventListener("DOMContentLoaded",function(){var s=null;try{s=localStorage.getItem(K)}catch(e){}
+var want=L.indexOf(s)>=0?s:null;
+if(!want){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+for(var i=0;i<n.length&&!want;i++){var c=String(n[i]).toLowerCase().split("-")[0];if(L.indexOf(c)>=0)want=c}}
+var alt=want&&want!==cur&&document.querySelector('link[rel="alternate"][hreflang="'+want+'"]');if(!alt)return;
+var t=S[want],u=new URL(alt.href),bar=document.createElement("div");bar.className="lang-suggest";bar.lang=want;bar.setAttribute("role","region");bar.setAttribute("aria-label",t[1]);
+var p=document.createElement("p");p.textContent=t[0];var a=document.createElement("a");a.href=u.pathname+location.hash;a.textContent=t[1];a.setAttribute("data-setlang",want);a.hreflang=want;
+var x=document.createElement("button");x.type="button";x.setAttribute("aria-label",t[2]);x.textContent="×";x.onclick=function(){save(cur);bar.remove()};
+bar.append(p,a,x);document.body.append(bar)})})();</script>
+<title>Dein Panisto-Konto löschen · Panisto</title>
+<meta name="description" content="So löschst du dein Panisto-Konto und deine Daten: in der App mit wenigen Tippern oder per E-Mail, wenn du die App nicht mehr hast.">
+<link rel="canonical" href="https://panisto.app/de/delete-account/">
+<link rel="alternate" hreflang="en" href="https://panisto.app/delete-account/">
+<link rel="alternate" hreflang="nl" href="https://panisto.app/nl/delete-account/">
+<link rel="alternate" hreflang="de" href="https://panisto.app/de/delete-account/">
+<link rel="alternate" hreflang="es" href="https://panisto.app/es/delete-account/">
+<link rel="alternate" hreflang="fr" href="https://panisto.app/fr/delete-account/">
+<link rel="alternate" hreflang="x-default" href="https://panisto.app/delete-account/">
+<meta name="theme-color" content="#0A3D2E">
+<meta property="og:title" content="Dein Panisto-Konto löschen · Panisto">
+<meta property="og:description" content="So löschst du dein Panisto-Konto und deine Daten: in der App mit wenigen Tippern oder per E-Mail, wenn du die App nicht mehr hast.">
+<meta property="og:url" content="https://panisto.app/de/delete-account/">
+<meta property="og:image" content="https://panisto.app/assets/og-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Das Panisto-Logo, eine Pfanne, neben den Worten: Rezepte und Einkäufe, geteilt mit deinem Haushalt.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panisto">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dein Panisto-Konto löschen · Panisto">
+<meta name="twitter:description" content="So löschst du dein Panisto-Konto und deine Daten: in der App mit wenigen Tippern oder per E-Mail, wenn du die App nicht mehr hast.">
+<meta name="twitter:image" content="https://panisto.app/assets/og-de.png">
+<meta name="twitter:image:alt" content="Das Panisto-Logo, eine Pfanne, neben den Worten: Rezepte und Einkäufe, geteilt mit deinem Haushalt.">
+
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body class="is-doc">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="brand" href="/de/" aria-label="Panisto, Start"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+  <nav class="nav-links" aria-label="Hauptmenü"><a href="/de/">Start</a><a href="/de/faq/">FAQ</a><a href="/de/privacy/">Datenschutzerklärung</a><a href="/de/terms/">Nutzungsbedingungen</a></nav>
+  <details class="lang-menu">
+    <summary aria-label="Sprache: Deutsch"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-name">Deutsch</span><span class="lm-code" aria-hidden="true">DE</span><span class="chev" aria-hidden="true"></span></summary>
+    <ul><li><a href="/delete-account/" hreflang="en" lang="en" data-setlang="en">English</a></li><li><a href="/nl/delete-account/" hreflang="nl" lang="nl" data-setlang="nl">Nederlands</a></li><li><a href="/de/delete-account/" hreflang="de" lang="de" data-setlang="de" aria-current="true">Deutsch <small>beta</small><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></a></li><li><a href="/es/delete-account/" hreflang="es" lang="es" data-setlang="es">Español <small>beta</small></a></li><li><a href="/fr/delete-account/" hreflang="fr" lang="fr" data-setlang="fr">Français <small>beta</small></a></li></ul>
+  </details>
+</div></header>
+<main id="main">
+<section class="doc-head"><div class="wrap">
+  <p class="crumbs"><a href="/de/">Panisto</a><span>/</span>Dein Panisto-Konto löschen</p>
+  <h1>Dein Panisto-Konto löschen</h1>
+  <p class="doc-intro">Du kannst dein Panisto-Konto jederzeit löschen. Hier steht, wie es geht, was gelöscht wird und was bleibt.</p>
+</div></section>
+<div class="wrap"><article class="doc del-doc">
+  <section id="in-app"><h2><span class="n">01</span>In der App (am schnellsten)</h2><ol class="steps"><li>Öffne Panisto und geh zu Einstellungen &gt; Konto.</li><li>Optional: Tippe auf Meine Daten herunterladen, um eine Kopie deiner Rezepte zu behalten.</li><li>Tippe auf Mein Konto löschen.</li><li>Gib zur Bestätigung deine E-Mail-Adresse ein und tippe auf Mein Konto endgültig löschen.</li></ol><p>Dein Konto wird sofort gelöscht und du wirst abgemeldet.</p></section>
+  <section id="by-email"><h2><span class="n">02</span>Ohne die App</h2><p>Schreib eine E-Mail an privacy@panisto.app von der E-Mail-Adresse, die du für Panisto nutzt, mit dem Betreff „Mein Konto löschen“. Wir löschen das Konto innerhalb von 30 Tagen, meist viel schneller, und bestätigen es dir. Schreibst du von einer anderen Adresse, prüfen wir zuerst, ob das Konto dir gehört.</p><p class="ctas del-cta"><a class="btn-primary" href="mailto:privacy@panisto.app?subject=Mein%20Konto%20l%C3%B6schen"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Löschanfrage per E-Mail senden</a></p></section>
+  <section id="deleted"><h2><span class="n">03</span>Was gelöscht wird</h2><ul><li>Deine Anmeldung: E-Mail-Adresse, Passwort und Verknüpfung mit Google.</li><li>Dein Name und dein Profil.</li><li>Deine privaten Notizen zu Rezepten, deine Stimmen für Mahlzeiten und Ideen und deine Absturzberichte.</li><li>Jeder Haushalt, in dem nur du bist, mit allen Rezepten, Fotos, Listen, Plänen und Karten.</li></ul></section>
+  <section id="kept"><h2><span class="n">04</span>Was bleibt</h2><ul><li>In einem geteilten Haushalt bleiben Rezepte, Listen, Pläne, Karten und die Personen am Tisch für die anderen erhalten, ohne deinen Namen. Das am längsten dabei gewesene Mitglied wird Eigentümer. Entferne vorher, was du nicht zurücklassen möchtest.</li><li>Ideen, die du auf der Ideenseite gepostet hast, bleiben anonym stehen, so wie sie schon waren.</li></ul></section>
+  <p class="del-help">Fragen? Schreib an <a href="mailto:privacy@panisto.app">privacy@panisto.app</a> · <a href="/de/privacy/">Datenschutzerklärung →</a></p>
+</article></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="/de/"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+      <p>Rezepte und Einkäufe, geteilt mit deinem Haushalt.</p>
+    </div>
+    <nav aria-label="Produkt"><h2>Produkt</h2><a href="/de/#how">So funktioniert’s</a><a href="/de/#features">Funktionen</a><a href="/de/faq/">FAQ</a></nav>
+    <nav aria-label="Rechtliches"><h2>Rechtliches</h2><a href="/de/privacy/">Datenschutzerklärung</a><a href="/de/terms/">Nutzungsbedingungen</a><a href="/de/delete-account/">Konto löschen</a><a href="mailto:support@panisto.app">Kontakt</a></nav>
+    <nav aria-label="Sprache"><h2>Sprache</h2><a href="/delete-account/" hreflang="en" lang="en" data-setlang="en">English</a><a href="/nl/delete-account/" hreflang="nl" lang="nl" data-setlang="nl">Nederlands</a><a href="/de/delete-account/" hreflang="de" lang="de" data-setlang="de" aria-current="true">Deutsch (beta)</a><a href="/es/delete-account/" hreflang="es" lang="es" data-setlang="es">Español (beta)</a><a href="/fr/delete-account/" hreflang="fr" lang="fr" data-setlang="fr">Français (beta)</a></nav>
+  </div>
+  <p class="copy">© 2026 Panisto</p>
+</div></footer>
+</body>
+</html>

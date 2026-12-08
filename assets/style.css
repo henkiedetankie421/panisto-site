@@ -202,6 +202,13 @@ p { text-wrap: pretty; }
 .doc li::before { content: ""; position: absolute; left: 3px; top: .72em; width: 7px; height: 7px; border-radius: 50%; background: var(--brand); }
 .doc section.warn { margin: 12px 0; padding: 26px 26px 24px; border: 1.5px solid color-mix(in srgb, var(--danger) 35%, transparent); border-radius: 24px; background: var(--danger-soft); }
 .doc section.warn + section { border-top: 0; }
+.doc ol.steps { margin: 0 0 14px; padding: 0; list-style: none; counter-reset: st; display: grid; gap: 12px; }
+.doc ol.steps li { counter-increment: st; padding-left: 40px; min-height: 28px; }
+.doc ol.steps li::before { content: counter(st); left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--brand-soft); color: var(--brand-ink); font: 700 14px/28px var(--body); text-align: center; }
+.del-doc { padding: 48px 0 72px; }
+.del-cta { margin-top: 18px !important; }
+.del-cta .btn-primary { padding: 0 22px; text-decoration: none; }
+.del-help { margin-top: 28px !important; padding-top: 24px; border-top: 1px solid var(--line); }
 .doc section.warn h2 .n { color: var(--danger); background: color-mix(in srgb, var(--danger) 14%, transparent); }
 .doc section.warn li::before { background: var(--danger); }
 .totop { margin: 24px 0 0; font-weight: 600; }
