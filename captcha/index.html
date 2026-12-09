@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Panisto check</title>
+<style>html,body{margin:0;background:transparent;display:flex;justify-content:center;align-items:flex-start}</style>
+</head>
+<body>
+<div id="box"></div>
+<script>
+(function () {
+  var app = window.ReactNativeWebView;
+  function send(m) { if (app) app.postMessage(JSON.stringify(m)); }
+  var local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  var lang = (new URLSearchParams(location.search).get("lang") || "auto").slice(0, 5);
+  window.onTurnstileLoad = function () {
+    try {
+      turnstile.render("#box", {
+        sitekey: local ? "1x00000000000000000000AA" : "0x4AAAAAAGnU0xU29lDvtVUi",
+        appearance: "interaction-only",
+        language: /^[a-z]{2}$/.test(lang) ? lang : "auto",
+        callback: function (token) { send({ type: "token", token: token }); },
+        "before-interactive-callback": function () { send({ type: "interactive" }); },
+        "error-callback": function () { send({ type: "error" }); return true; },
+        "expired-callback": function () { send({ type: "error" }); }
+      });
+    } catch (e) { send({ type: "error" }); }
+  };
+  var s = document.createElement("script");
+  s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad";
+  s.async = true;
+  s.onerror = function () { send({ type: "error" }); };
+  document.head.appendChild(s);
+})();
+</script>
+</body>
+</html>
