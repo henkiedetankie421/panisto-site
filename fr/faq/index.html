@@ -99,5 +99,12 @@ bar.append(p,a,x);document.body.append(bar)})})();</script>
   </div>
   <p class="copy">© 2026 Panisto</p>
 </div></footer>
+<script>(function(){try{var n=navigator;if(n.globalPrivacyControl||n.doNotTrack==="1"||location.hostname!=="panisto.app")return;
+var id=(crypto.randomUUID?crypto.randomUUID():String(Math.random()).slice(2)),p=location.pathname.replace(/[^a-z0-9/_-]/gi,"").slice(0,80);
+function send(e,x){var b={event:e,properties:Object.assign({distinct_id:id,$process_person_profile:false,$geoip_disable:true,$lib:"panisto-site",$pathname:p,$current_url:location.origin+p,language:"fr"},x||{}),timestamp:new Date().toISOString()};
+try{fetch("https://eu.i.posthog.com/batch/",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({api_key:"phc_ptjyLeY2nCNYznySegUZWd529s9WNFozZFRoedUfUpjf",batch:[b]})})}catch(_){}}
+send("$pageview");
+document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";
+var t=h.indexOf("/app")===0?"app":/play.google/.test(h)?"play":null;if(t)send("site_link_clicked",{target:t})},true)}catch(_){}})();</script>
 </body>
 </html>
