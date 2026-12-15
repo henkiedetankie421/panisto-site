@@ -387,6 +387,10 @@ a.store { text-decoration: none; }
 .confirm-card button.store:disabled { opacity: .7; cursor: default; }
 .confirm-card .ghost { width: 100%; justify-content: center; }
 .confirm-card [hidden] { display: none; }
+/* Household invite landing page (/join/) */
+.confirm-card a.store { width: 100%; justify-content: center; padding: 14px 22px; text-decoration: none; }
+.confirm-card p.join-code { color: var(--fg); font-size: 30px; font-weight: 800; letter-spacing: .18em; }
+.confirm-card p.join-hint { font-size: 14px; }
 
 /* Help and FAQ page (scripts/website/support-faq.mjs): topic chips, one section per topic, contact card. */
 .help-topics { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; max-width: 820px; }

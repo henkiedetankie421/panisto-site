@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Panisto</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body class="is-doc">
+<main id="main" class="confirm"><div class="confirm-card">
+  <img src="/assets/logo.svg" alt="Panisto" width="64" height="64">
+  <h1 id="j-title">Join a household on Panisto</h1>
+  <p id="j-text">You were invited to share lists, recipes and meal plans. Your invite code:</p>
+  <p id="j-code" class="join-code" hidden></p>
+  <a id="j-app" class="store" hidden></a>
+  <a id="j-web" class="store" hidden></a>
+  <p id="j-hint" class="join-hint"></p>
+</div></main>
+<script>(function(){
+var T={"en":{"title":"Join a household on Panisto","intro":"You were invited to share lists, recipes and meal plans. Your invite code:","app":"Open in the Panisto app","web":"Continue in the browser","bad":"This invite link is incomplete. Ask the person who invited you for a new QR code or invite code.","hint":"Panisto asks you to confirm before you join."},"nl":{"title":"Doe mee met een huishouden op Panisto","intro":"Je bent uitgenodigd om lijsten, recepten en weekmenu's te delen. Je uitnodigingscode:","app":"Openen in de Panisto-app","web":"Verder in de browser","bad":"Deze uitnodigingslink is niet compleet. Vraag degene die je uitnodigde om een nieuwe QR-code of uitnodigingscode.","hint":"Panisto vraagt je eerst om te bevestigen voordat je meedoet."},"de":{"title":"Einem Haushalt bei Panisto beitreten","intro":"Du wurdest eingeladen, Listen, Rezepte und Essenspläne zu teilen. Dein Einladungscode:","app":"In der Panisto-App öffnen","web":"Im Browser weiter","bad":"Dieser Einladungslink ist unvollständig. Bitte die Person, die dich eingeladen hat, um einen neuen QR-Code oder Einladungscode.","hint":"Panisto fragt nach, bevor du beitrittst."},"es":{"title":"Únete a un hogar en Panisto","intro":"Te han invitado a compartir listas, recetas y menús. Tu código de invitación:","app":"Abrir en la app Panisto","web":"Seguir en el navegador","bad":"Este enlace de invitación está incompleto. Pide a quien te invitó un nuevo código QR o código de invitación.","hint":"Panisto te pide confirmación antes de unirte."},"fr":{"title":"Rejoindre un foyer sur Panisto","intro":"Tu as été invité à partager listes, recettes et menus. Ton code d'invitation :","app":"Ouvrir dans l'app Panisto","web":"Continuer dans le navigateur","bad":"Ce lien d'invitation est incomplet. Demande à la personne qui t'a invité un nouveau code QR ou code d'invitation.","hint":"Panisto te demande de confirmer avant de rejoindre."}};
+var lang=null,n=navigator.languages||[navigator.language||""];for(var i=0;i<n.length&&!lang;i++){var c=String(n[i]).toLowerCase().split("-")[0];if(T[c])lang=c}
+lang=lang||"en";var t=T[lang];document.documentElement.lang=lang;document.title=t.title+" · Panisto";
+var $=function(id){return document.getElementById(id)};
+$("j-title").textContent=t.title;
+// Same alphabet as the database's invite codes: 8 characters, no 0/O/1/I.
+var code=String(new URLSearchParams(location.search).get("code")||"").replace(/[^A-Za-z0-9]/g,"").toUpperCase();
+if(!/^[A-HJ-NP-Z2-9]{8}$/.test(code)){$("j-text").textContent=t.bad;return}
+$("j-text").textContent=t.intro;$("j-code").textContent=code;$("j-code").hidden=false;$("j-hint").textContent=t.hint;
+var web="/app/join?code="+code,w=$("j-web");w.href=web;w.textContent=t.web;w.hidden=false;
+if(/Android/i.test(navigator.userAgent)){var a=$("j-app");
+ a.href="intent://join?code="+code+"#Intent;scheme=panisto;package=app.panisto;S.browser_fallback_url="+encodeURIComponent(location.origin+web)+";end";
+ a.textContent=t.app;a.hidden=false;w.className="ghost"}
+})();</script>
+</body>
+</html>

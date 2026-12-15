@@ -1,0 +1,5 @@
+var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="24b88c68-b1bd-4e0a-9709-2a70b1c0eb5f",_sentryDebugIdIdentifier="sentry-dbid-24b88c68-b1bd-4e0a-9709-2a70b1c0eb5f")}catch(e){}
+var SENTRY_RELEASE;SENTRY_RELEASE={name: "Panisto", version: "0.1.0"};
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return c}});var t=r(d[0]),n=r(d[1]),o=r(d[2]),s=r(d[3]),u=r(d[4]);function c(){const{section:c}=(0,t.useLocalSearchParams)(),l=c in s.SECTION_TITLES?c:"household",{wide:S}=(0,n.useLayout)();return S?(0,u.jsx)(o.SettingsSplit,{section:l}):(0,u.jsx)(s.SettingsSection,{section:l})}},783,[813,823,875,876,289]);
+//# sourceMappingURL=/app/_expo/static/js/web/[section]-be182737e47be6deba65794cc21e879d.js.map
+//# debugId=24b88c68-b1bd-4e0a-9709-2a70b1c0eb5f
