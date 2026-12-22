@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var L=["en","nl","de","es","fr"],S={"en":["This page is also in English.","Switch to English","Close"],"nl":["Deze pagina is ook in het Nederlands.","Naar Nederlands","Sluiten"],"de":["Diese Seite gibt es auch auf Deutsch.","Auf Deutsch lesen","Schließen"],"es":["Esta página también está en español.","Ver en español","Cerrar"],"fr":["Cette page existe aussi en français.","Voir en français","Fermer"]},K="panisto-lang",cur="en";
+function save(v){try{localStorage.setItem(K,v)}catch(e){}}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-setlang]");if(a)save(a.getAttribute("data-setlang"));
+document.querySelectorAll("details.lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false})});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lang-menu[open]").forEach(function(d){d.open=false;d.querySelector("summary").focus()})});
+document.addEventListener("DOMContentLoaded",function(){var s=null;try{s=localStorage.getItem(K)}catch(e){}
+var want=L.indexOf(s)>=0?s:null;
+if(!want){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+for(var i=0;i<n.length&&!want;i++){var c=String(n[i]).toLowerCase().split("-")[0];if(L.indexOf(c)>=0)want=c}}
+var alt=want&&want!==cur&&document.querySelector('link[rel="alternate"][hreflang="'+want+'"]');if(!alt)return;
+var t=S[want],u=new URL(alt.href),bar=document.createElement("div");bar.className="lang-suggest";bar.lang=want;bar.setAttribute("role","region");bar.setAttribute("aria-label",t[1]);
+var p=document.createElement("p");p.textContent=t[0];var a=document.createElement("a");a.href=u.pathname+location.hash;a.textContent=t[1];a.setAttribute("data-setlang",want);a.hreflang=want;
+var x=document.createElement("button");x.type="button";x.setAttribute("aria-label",t[2]);x.textContent="×";x.onclick=function(){save(cur);bar.remove()};
+bar.append(p,a,x);document.body.append(bar)})})();</script>
+<title>Meal Planner for Food Allergies and Diets | Panisto</title>
+<meta name="description" content="Cooking for someone with an allergy or a diet? Panisto marks recipes that don't suit them, names the ingredient and suggests a swap you choose.">
+<link rel="canonical" href="https://panisto.app/allergy-friendly-meal-planner/">
+<link rel="alternate" hreflang="en" href="https://panisto.app/allergy-friendly-meal-planner/">
+<link rel="alternate" hreflang="nl" href="https://panisto.app/nl/koken-met-allergieen/">
+<link rel="alternate" hreflang="de" href="https://panisto.app/de/kochen-mit-allergien/">
+<link rel="alternate" hreflang="es" href="https://panisto.app/es/cocinar-con-alergias/">
+<link rel="alternate" hreflang="fr" href="https://panisto.app/fr/cuisiner-avec-des-allergies/">
+<link rel="alternate" hreflang="x-default" href="https://panisto.app/allergy-friendly-meal-planner/">
+<meta name="robots" content="max-image-preview:large">
+<meta name="theme-color" content="#0A3D2E">
+<meta property="og:title" content="Meal Planner for Food Allergies and Diets | Panisto">
+<meta property="og:description" content="Cooking for someone with an allergy or a diet? Panisto marks recipes that don't suit them, names the ingredient and suggests a swap you choose.">
+<meta property="og:url" content="https://panisto.app/allergy-friendly-meal-planner/">
+<meta property="og:image" content="https://panisto.app/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Panisto logo, a skillet, next to the words: Recipes and groceries, shared with your household.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panisto">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meal Planner for Food Allergies and Diets | Panisto">
+<meta name="twitter:description" content="Cooking for someone with an allergy or a diet? Panisto marks recipes that don't suit them, names the ingredient and suggests a swap you choose.">
+<meta name="twitter:image" content="https://panisto.app/assets/og-en.png">
+<meta name="twitter:image:alt" content="The Panisto logo, a skillet, next to the words: Recipes and groceries, shared with your household.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Panisto","item":"https://panisto.app/"},{"@type":"ListItem","position":2,"name":"Allergies","item":"https://panisto.app/allergy-friendly-meal-planner/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","@id":"https://panisto.app/#app","name":"Panisto","operatingSystem":"Android, Web","applicationCategory":"LifestyleApplication","description":"Plan the week's dinners together, share one synced grocery list and cook with every allergy and diet in mind. No ads, no tracking, data in the EU.","url":"https://panisto.app/","image":"https://panisto.app/assets/icon-512.png","inLanguage":"en","creator":{"@id":"https://veliven.eu/#org"},"publisher":{"@id":"https://panisto.app/#org"},"screenshot":["https://panisto.app/assets/screens/today-en.webp","https://panisto.app/assets/screens/recipe-en.webp","https://panisto.app/assets/screens/plan-en.webp","https://panisto.app/assets/screens/list-en.webp","https://panisto.app/assets/screens/cook-en.webp"]}</script>
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=88773843">
+</head>
+<body class="is-topic">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="brand" href="/" aria-label="Panisto, Home"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+  <nav class="nav-links" aria-label="Main"><a href="/meal-planner/">Meal planner</a><a href="/shared-grocery-list/">Shopping list</a><a href="/recipe-keeper/">Recipes</a><a href="/allergy-friendly-meal-planner/" aria-current="page">Allergies</a><a href="/faq/">FAQ</a></nav>
+  <details class="lang-menu">
+    <summary aria-label="Language: English"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-name">English</span><span class="lm-code" aria-hidden="true">EN</span><span class="chev" aria-hidden="true"></span></summary>
+    <ul><li><a href="/allergy-friendly-meal-planner/" hreflang="en" lang="en" data-setlang="en" aria-current="true">English<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></a></li><li><a href="/nl/koken-met-allergieen/" hreflang="nl" lang="nl" data-setlang="nl">Nederlands</a></li><li><a href="/de/kochen-mit-allergien/" hreflang="de" lang="de" data-setlang="de">Deutsch <small>beta</small></a></li><li><a href="/es/cocinar-con-alergias/" hreflang="es" lang="es" data-setlang="es">Español <small>beta</small></a></li><li><a href="/fr/cuisiner-avec-des-allergies/" hreflang="fr" lang="fr" data-setlang="fr">Français <small>beta</small></a></li></ul>
+  </details>
+  <a class="nav-signin" href="/app/" data-setlang="en">Sign in</a>
+</div></header>
+<main id="main">
+<section class="hero topic-hero"><div class="wrap hero-in">
+  <div class="hero-copy">
+    <p class="crumbs"><a href="/">Panisto</a><span aria-hidden="true">/</span>Allergies</p>
+    <h1>Meal planning with allergies and diets in mind</h1>
+    <p class="lead">One child can't have dairy, your partner doesn't eat meat and a friend is coming to dinner. Panisto keeps track of who eats what, so you don't have to.</p>
+    <div class="ctas">
+      <a class="store web-main" href="/app/" data-setlang="en"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span><small>Computer, iPhone or Android</small>Use it now in your browser</span></a>
+      <a class="ghost web-cta" href="/#get"><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.8v16.4a1 1 0 0 0 1.5.9l14-8.2a1 1 0 0 0 0-1.8l-14-8.2A1 1 0 0 0 5 3.8z"/></svg><span><small>Android · now in testing</small>Coming soon to Google Play</span></a>
+    </div>
+  </div>
+  <div class="solo"><figure class="phone"><img src="/assets/screens/allergy-en-720.webp" srcset="/assets/screens/allergy-en-720.webp 720w, /assets/screens/allergy-en.webp 1440w" sizes="300px" alt="Panisto suggests oat milk instead of milk for Noor, who can't have dairy" width="1440" height="3120" fetchpriority="high"></figure></div>
+</div></section>
+<div class="wrap parts"><div><h2>Set it once per person</h2><p>Add the people you cook for, with their allergies, diet and the things they don't like. Fourteen common allergens are included, from gluten and dairy to nuts and sesame.</p></div><div><h2>See which ingredient is the problem</h2><p>A recipe that doesn't suit someone is marked, with the ingredient and the person's name. An ingredient Panisto can't check is shown as not checked, never as safe.</p></div></div>
+<section class="section alt"><div class="wrap split">
+  <div class="split-copy parts-col"><div><h2>Swap it and shop for the right thing</h2><p>Choose a suggested replacement or type your own. The recipe changes and the replacement goes on your shopping list.</p></div><div><h2>A help, not a guarantee</h2><p>A recipe, an import or a suggested swap can be wrong, and products change. Always read the label, and with a severe allergy follow the advice of your doctor or dietitian.</p></div></div>
+  <figure class="phone"><img src="/assets/screens/list-en-720.webp" srcset="/assets/screens/list-en-720.webp 720w, /assets/screens/list-en.webp 1440w" sizes="300px" alt="The shared shopping list in Panisto, sorted by aisle" width="1440" height="3120" loading="lazy"></figure>
+</div></section>
+<section class="section" aria-labelledby="qa-h"><div class="wrap faq-split">
+  <div><h2 id="qa-h">Good to know</h2><p><a class="link-arrow" href="/faq/">All questions <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div>
+  <div class="faq">
+    <details><summary><h3>Does Panisto plan around allergies?</h3><span class="chev" aria-hidden="true"></span></summary><p>Yes. When Panisto plans your dinners, it leaves out recipes that conflict with the allergies and diets it knows. Do check the recipe and the labels yourself.</p></details>
+    <details><summary><h3>Who can see this information?</h3><span class="chev" aria-hidden="true"></span></summary><p>Only the people in your household. Allergies and diets are health information, so Panisto stores them only after you agree, and you can withdraw that at any time.</p></details>
+    <details><summary><h3>Are gluten-free products kept apart?</h3><span class="chev" aria-hidden="true"></span></summary><p>Yes. Free-from products are separate products on your list and are never added up with the regular version.</p></details>
+  </div>
+</div></section>
+<nav class="wrap more" aria-labelledby="more-h"><h2 id="more-h">More about Panisto</h2><ul><li><a href="/meal-planner/"><span>A weekly meal planner for the whole household</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="/shared-grocery-list/"><span>One shared grocery list that updates live</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="/recipe-keeper/"><span>Keep all your recipes in one place</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul></nav>
+<section class="section cta-sec" id="get" aria-labelledby="cta-h"><div class="wrap cta">
+  <img src="/assets/logo.svg" alt="" width="72" height="72" loading="lazy">
+  <div><h2 id="cta-h">Start today, on any device</h2><p>Use Panisto in your browser now, on a computer, iPhone or Android phone. The Android app comes to Google Play soon and an iPhone app is on its way.</p></div>
+  <p class="cta-btns"><a class="store web-main" href="/app/" data-setlang="en"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span><small>Computer, iPhone or Android</small>Use it now in your browser</span></a></p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+      <p>Recipes and groceries, shared with your household.</p>
+    </div>
+    <nav aria-label="Product"><h2>Product</h2><a href="/meal-planner/">Meal planner</a><a href="/shared-grocery-list/">Shopping list</a><a href="/recipe-keeper/">Recipes</a><a href="/allergy-friendly-meal-planner/">Allergies</a><a href="/faq/">FAQ</a></nav>
+    <nav aria-label="Legal"><h2>Legal</h2><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/delete-account/">Delete account</a><a href="mailto:support@panisto.app">Contact</a></nav>
+    <nav aria-label="Language"><h2>Language</h2><a href="/allergy-friendly-meal-planner/" hreflang="en" lang="en" data-setlang="en" aria-current="true">English</a><a href="/nl/koken-met-allergieen/" hreflang="nl" lang="nl" data-setlang="nl">Nederlands</a><a href="/de/kochen-mit-allergien/" hreflang="de" lang="de" data-setlang="de">Deutsch (beta)</a><a href="/es/cocinar-con-alergias/" hreflang="es" lang="es" data-setlang="es">Español (beta)</a><a href="/fr/cuisiner-avec-des-allergies/" hreflang="fr" lang="fr" data-setlang="fr">Français (beta)</a></nav>
+  </div>
+  <p class="copy">© 2026 <a href="https://veliven.eu/">Veliven Studio</a> · <a href="/terms/#who-we-are">Company details</a></p>
+</div></footer>
+<script>(function(){try{var n=navigator;if(n.globalPrivacyControl||n.doNotTrack==="1"||location.hostname!=="panisto.app")return;
+var id=(crypto.randomUUID?crypto.randomUUID():String(Math.random()).slice(2)),p=location.pathname.replace(/[^a-z0-9/_-]/gi,"").slice(0,80);
+function send(e,x){var b={event:e,properties:Object.assign({distinct_id:id,$process_person_profile:false,$geoip_disable:true,$lib:"panisto-site",$pathname:p,$current_url:location.origin+p,language:"en"},x||{}),timestamp:new Date().toISOString()};
+try{fetch("https://eu.i.posthog.com/batch/",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({api_key:"phc_ptjyLeY2nCNYznySegUZWd529s9WNFozZFRoedUfUpjf",batch:[b]})})}catch(_){}}
+send("$pageview");
+document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";
+var t=h.indexOf("/app")===0?"app":/play.google/.test(h)?"play":null;if(t)send("site_link_clicked",{target:t})},true)}catch(_){}})();</script>
+</body>
+</html>

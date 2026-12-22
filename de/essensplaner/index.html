@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var L=["en","nl","de","es","fr"],S={"en":["This page is also in English.","Switch to English","Close"],"nl":["Deze pagina is ook in het Nederlands.","Naar Nederlands","Sluiten"],"de":["Diese Seite gibt es auch auf Deutsch.","Auf Deutsch lesen","Schließen"],"es":["Esta página también está en español.","Ver en español","Cerrar"],"fr":["Cette page existe aussi en français.","Voir en français","Fermer"]},K="panisto-lang",cur="de";
+function save(v){try{localStorage.setItem(K,v)}catch(e){}}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-setlang]");if(a)save(a.getAttribute("data-setlang"));
+document.querySelectorAll("details.lang-menu[open]").forEach(function(d){if(!d.contains(e.target))d.open=false})});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.lang-menu[open]").forEach(function(d){d.open=false;d.querySelector("summary").focus()})});
+document.addEventListener("DOMContentLoaded",function(){var s=null;try{s=localStorage.getItem(K)}catch(e){}
+var want=L.indexOf(s)>=0?s:null;
+if(!want){var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+for(var i=0;i<n.length&&!want;i++){var c=String(n[i]).toLowerCase().split("-")[0];if(L.indexOf(c)>=0)want=c}}
+var alt=want&&want!==cur&&document.querySelector('link[rel="alternate"][hreflang="'+want+'"]');if(!alt)return;
+var t=S[want],u=new URL(alt.href),bar=document.createElement("div");bar.className="lang-suggest";bar.lang=want;bar.setAttribute("role","region");bar.setAttribute("aria-label",t[1]);
+var p=document.createElement("p");p.textContent=t[0];var a=document.createElement("a");a.href=u.pathname+location.hash;a.textContent=t[1];a.setAttribute("data-setlang",want);a.hreflang=want;
+var x=document.createElement("button");x.type="button";x.setAttribute("aria-label",t[2]);x.textContent="×";x.onclick=function(){save(cur);bar.remove()};
+bar.append(p,a,x);document.body.append(bar)})})();</script>
+<title>Essensplaner-App für die ganze Familie | Panisto</title>
+<meta name="description" content="Plant das Essen der Woche gemeinsam. Panisto füllt freie Abende mit euren Rezepten, passt Portionen an und schreibt Fehlendes auf die Einkaufsliste.">
+<link rel="canonical" href="https://panisto.app/de/essensplaner/">
+<link rel="alternate" hreflang="en" href="https://panisto.app/meal-planner/">
+<link rel="alternate" hreflang="nl" href="https://panisto.app/nl/weekmenu-planner/">
+<link rel="alternate" hreflang="de" href="https://panisto.app/de/essensplaner/">
+<link rel="alternate" hreflang="es" href="https://panisto.app/es/menu-semanal/">
+<link rel="alternate" hreflang="fr" href="https://panisto.app/fr/planificateur-de-repas/">
+<link rel="alternate" hreflang="x-default" href="https://panisto.app/meal-planner/">
+<meta name="robots" content="max-image-preview:large">
+<meta name="theme-color" content="#0A3D2E">
+<meta property="og:title" content="Essensplaner-App für die ganze Familie | Panisto">
+<meta property="og:description" content="Plant das Essen der Woche gemeinsam. Panisto füllt freie Abende mit euren Rezepten, passt Portionen an und schreibt Fehlendes auf die Einkaufsliste.">
+<meta property="og:url" content="https://panisto.app/de/essensplaner/">
+<meta property="og:image" content="https://panisto.app/assets/og-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Das Panisto-Logo, eine Pfanne, neben den Worten: Rezepte und Einkäufe, geteilt mit deinem Haushalt.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panisto">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Essensplaner-App für die ganze Familie | Panisto">
+<meta name="twitter:description" content="Plant das Essen der Woche gemeinsam. Panisto füllt freie Abende mit euren Rezepten, passt Portionen an und schreibt Fehlendes auf die Einkaufsliste.">
+<meta name="twitter:image" content="https://panisto.app/assets/og-de.png">
+<meta name="twitter:image:alt" content="Das Panisto-Logo, eine Pfanne, neben den Worten: Rezepte und Einkäufe, geteilt mit deinem Haushalt.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Panisto","item":"https://panisto.app/de/"},{"@type":"ListItem","position":2,"name":"Essensplaner","item":"https://panisto.app/de/essensplaner/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","@id":"https://panisto.app/#app","name":"Panisto","operatingSystem":"Android, Web","applicationCategory":"LifestyleApplication","description":"Plane die Abendessen der Woche gemeinsam, teile eine synchrone Einkaufsliste und koche mit Blick auf jede Allergie. Ohne Werbung, Daten in der EU.","url":"https://panisto.app/de/","image":"https://panisto.app/assets/icon-512.png","inLanguage":"de","creator":{"@id":"https://veliven.eu/#org"},"publisher":{"@id":"https://panisto.app/#org"},"screenshot":["https://panisto.app/assets/screens/today-de.webp","https://panisto.app/assets/screens/recipe-de.webp","https://panisto.app/assets/screens/plan-de.webp","https://panisto.app/assets/screens/list-de.webp","https://panisto.app/assets/screens/cook-de.webp"]}</script>
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=88773843">
+</head>
+<body class="is-topic">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="brand" href="/de/" aria-label="Panisto, Start"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+  <nav class="nav-links" aria-label="Hauptmenü"><a href="/de/essensplaner/" aria-current="page">Essensplaner</a><a href="/de/gemeinsame-einkaufsliste/">Einkaufsliste</a><a href="/de/rezepte-app/">Rezepte</a><a href="/de/kochen-mit-allergien/">Allergien</a><a href="/de/faq/">FAQ</a></nav>
+  <details class="lang-menu">
+    <summary aria-label="Sprache: Deutsch"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lm-name">Deutsch</span><span class="lm-code" aria-hidden="true">DE</span><span class="chev" aria-hidden="true"></span></summary>
+    <ul><li><a href="/meal-planner/" hreflang="en" lang="en" data-setlang="en">English</a></li><li><a href="/nl/weekmenu-planner/" hreflang="nl" lang="nl" data-setlang="nl">Nederlands</a></li><li><a href="/de/essensplaner/" hreflang="de" lang="de" data-setlang="de" aria-current="true">Deutsch <small>beta</small><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></a></li><li><a href="/es/menu-semanal/" hreflang="es" lang="es" data-setlang="es">Español <small>beta</small></a></li><li><a href="/fr/planificateur-de-repas/" hreflang="fr" lang="fr" data-setlang="fr">Français <small>beta</small></a></li></ul>
+  </details>
+  <a class="nav-signin" href="/app/" data-setlang="de">Anmelden</a>
+</div></header>
+<main id="main">
+<section class="hero topic-hero"><div class="wrap hero-in">
+  <div class="hero-copy">
+    <p class="crumbs"><a href="/de/">Panisto</a><span aria-hidden="true">/</span>Essensplaner</p>
+    <h1>Der Essensplaner für den ganzen Haushalt</h1>
+    <p class="lead">Überlege einmal, was es gibt, und nicht jeden Abend neu. Alle in deinem Haushalt sehen dieselbe Woche, auf jedem Handy.</p>
+    <div class="ctas">
+      <a class="store web-main" href="/app/" data-setlang="de"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span><small>Computer, iPhone oder Android</small>Jetzt im Browser nutzen</span></a>
+      <a class="ghost web-cta" href="/de/#get"><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.8v16.4a1 1 0 0 0 1.5.9l14-8.2a1 1 0 0 0 0-1.8l-14-8.2A1 1 0 0 0 5 3.8z"/></svg><span><small>Android · jetzt im Test</small>Bald bei Google Play</span></a>
+    </div>
+  </div>
+  <div class="solo"><figure class="phone"><img src="/assets/screens/plan-de-720.webp" srcset="/assets/screens/plan-de-720.webp 720w, /assets/screens/plan-de.webp 1440w" sizes="300px" alt="Der Wochenplan mit dem heutigen Abendessen" width="1440" height="3120" fetchpriority="high"></figure></div>
+</div></section>
+<div class="wrap parts"><div><h2>Ein Wochenplan in wenigen Minuten</h2><p>Wähle einen Tag und tippe auf eine der Ideen oder suche in all deinen Rezepten. Auch Frühstück und Mittagessen passen in den Plan.</p></div><div><h2>Keine Idee? Panisto füllt die Lücken</h2><p>Panisto füllt freie Abende mit einer abwechslungsreichen Auswahl aus deinen eigenen Rezepten und berücksichtigt die Allergien und Ernährungsweisen an deinem Tisch. Gefällt es dir nicht, machst du es rückgängig.</p></div></div>
+<section class="section alt"><div class="wrap split">
+  <div class="split-copy parts-col"><div><h2>Die richtige Menge für alle, die mitessen</h2><p>Gib für jede Mahlzeit an, wer am Tisch sitzt. Die Portionen passen sich an, du kochst also für drei, wenn jemand auswärts isst.</p></div><div><h2>Vom Plan zum Einkauf mit einem Tippen</h2><p>Der Plan zeigt, wie viele Zutaten fehlen. Setze sie zusammen auf deine Liste. Was du immer zu Hause hast, wird übersprungen.</p></div></div>
+  <figure class="phone"><img src="/assets/screens/today-de-720.webp" srcset="/assets/screens/today-de-720.webp 720w, /assets/screens/today-de.webp 1440w" sizes="300px" alt="Der Heute-Bildschirm mit dem Abendessen und der Einkaufsliste" width="1440" height="3120" loading="lazy"></figure>
+</div></section>
+<section class="section" aria-labelledby="qa-h"><div class="wrap faq-split">
+  <div><h2 id="qa-h">Gut zu wissen</h2><p><a class="link-arrow" href="/de/faq/">Alle Fragen <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div>
+  <div class="faq">
+    <details><summary><h3>Können wir zusammen planen?</h3><span class="chev" aria-hidden="true"></span></summary><p>Ja. Lade deine Familie oder Mitbewohner mit einem Code oder Link ein. Änderungen erscheinen auf jedem Gerät, meist innerhalb von Sekunden.</p></details>
+    <details><summary><h3>Muss ich jeden Tag planen?</h3><span class="chev" aria-hidden="true"></span></summary><p>Nein. Plane zwei Abende oder die ganze Woche. Leere Tage bleiben leer, bis du eine Idee möchtest.</p></details>
+    <details><summary><h3>Was kostet das?</h3><span class="chev" aria-hidden="true"></span></summary><p>Panisto ist während der Testphase kostenlos. Du kannst es schon heute im Browser nutzen, und die Android-App kommt zu Google Play.</p></details>
+  </div>
+</div></section>
+<nav class="wrap more" aria-labelledby="more-h"><h2 id="more-h">Mehr über Panisto</h2><ul><li><a href="/de/gemeinsame-einkaufsliste/"><span>Eine gemeinsame Einkaufsliste, die live mitläuft</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="/de/rezepte-app/"><span>Alle deine Rezepte an einem Ort</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="/de/kochen-mit-allergien/"><span>Essen planen mit Blick auf Allergien und Ernährung</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul></nav>
+<section class="section cta-sec" id="get" aria-labelledby="cta-h"><div class="wrap cta">
+  <img src="/assets/logo.svg" alt="" width="72" height="72" loading="lazy">
+  <div><h2 id="cta-h">Heute starten, auf jedem Gerät</h2><p>Nutze Panisto schon jetzt im Browser, am Computer, auf dem iPhone oder auf dem Android-Handy. Die Android-App kommt bald zu Google Play, und eine iPhone-App ist in Arbeit.</p></div>
+  <p class="cta-btns"><a class="store web-main" href="/app/" data-setlang="de"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span><small>Computer, iPhone oder Android</small>Jetzt im Browser nutzen</span></a></p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="/de/"><img src="/assets/logo.svg" alt="" width="34" height="34"><span>Panisto</span></a>
+      <p>Rezepte und Einkäufe, geteilt mit deinem Haushalt.</p>
+    </div>
+    <nav aria-label="Produkt"><h2>Produkt</h2><a href="/de/essensplaner/">Essensplaner</a><a href="/de/gemeinsame-einkaufsliste/">Einkaufsliste</a><a href="/de/rezepte-app/">Rezepte</a><a href="/de/kochen-mit-allergien/">Allergien</a><a href="/de/faq/">FAQ</a></nav>
+    <nav aria-label="Rechtliches"><h2>Rechtliches</h2><a href="/de/privacy/">Datenschutzerklärung</a><a href="/de/terms/">Nutzungsbedingungen</a><a href="/de/delete-account/">Konto löschen</a><a href="mailto:support@panisto.app">Kontakt</a></nav>
+    <nav aria-label="Sprache"><h2>Sprache</h2><a href="/meal-planner/" hreflang="en" lang="en" data-setlang="en">English</a><a href="/nl/weekmenu-planner/" hreflang="nl" lang="nl" data-setlang="nl">Nederlands</a><a href="/de/essensplaner/" hreflang="de" lang="de" data-setlang="de" aria-current="true">Deutsch (beta)</a><a href="/es/menu-semanal/" hreflang="es" lang="es" data-setlang="es">Español (beta)</a><a href="/fr/planificateur-de-repas/" hreflang="fr" lang="fr" data-setlang="fr">Français (beta)</a></nav>
+  </div>
+  <p class="copy">© 2026 <a href="https://veliven.eu/">Veliven Studio</a> · <a href="/de/terms/#anbieter">Impressum</a></p>
+</div></footer>
+<script>(function(){try{var n=navigator;if(n.globalPrivacyControl||n.doNotTrack==="1"||location.hostname!=="panisto.app")return;
+var id=(crypto.randomUUID?crypto.randomUUID():String(Math.random()).slice(2)),p=location.pathname.replace(/[^a-z0-9/_-]/gi,"").slice(0,80);
+function send(e,x){var b={event:e,properties:Object.assign({distinct_id:id,$process_person_profile:false,$geoip_disable:true,$lib:"panisto-site",$pathname:p,$current_url:location.origin+p,language:"de"},x||{}),timestamp:new Date().toISOString()};
+try{fetch("https://eu.i.posthog.com/batch/",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({api_key:"phc_ptjyLeY2nCNYznySegUZWd529s9WNFozZFRoedUfUpjf",batch:[b]})})}catch(_){}}
+send("$pageview");
+document.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest&&ev.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";
+var t=h.indexOf("/app")===0?"app":/play.google/.test(h)?"play":null;if(t)send("site_link_clicked",{target:t})},true)}catch(_){}})();</script>
+</body>
+</html>
