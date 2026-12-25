@@ -1,0 +1,5 @@
+var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="9b4ce96a-f3a9-4bf2-b424-9779b34884b7",_sentryDebugIdIdentifier="sentry-dbid-9b4ce96a-f3a9-4bf2-b424-9779b34884b7")}catch(e){}
+var SENTRY_RELEASE;SENTRY_RELEASE={name: "Panisto", version: "0.1.0"};
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return o}});var t=r(d[0]),n=r(d[1]),u=r(d[2]);function o(){const{wide:o}=(0,n.useLayout)();return o?(0,u.jsx)(t.SettingsSplit,{section:"household"}):(0,u.jsx)(t.SettingsMenu,{})}},740,[848,781,245]);
+//# sourceMappingURL=/app/_expo/static/js/web/index-d42e8f2780bdc77766c4b29f563d5ae6.js.map
+//# debugId=9b4ce96a-f3a9-4bf2-b424-9779b34884b7
