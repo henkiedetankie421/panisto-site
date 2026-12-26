@@ -1,3 +1,5 @@
 var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="797302ff-1897-4b26-9521-bae8b0b5caa2",_sentryDebugIdIdentifier="sentry-dbid-797302ff-1897-4b26-9521-bae8b0b5caa2")}catch(e){}
 var SENTRY_RELEASE;SENTRY_RELEASE={name: "Panisto", version: "1.0.0"};
 __d(function(g,r,i,a,m,_e,d){"use strict";Object.defineProperty(_e,'__esModule',{value:!0}),Object.defineProperty(_e,"default",{enumerable:!0,get:function(){return c}});var e,t=r(d[0]),n=r(d[1]),o=(e=n)&&e.__esModule?e:{default:e},s=r(d[2]),l=r(d[3]),u=r(d[4]);function c(){const e=(0,l.useT)(),n=(0,t.useRouter)();return(0,u.jsx)(s.Screen,{tone:"soft",narrow:!0,children:(0,u.jsx)(o.default,{className:"flex-1 justify-center px-5",children:(0,u.jsx)(s.Empty,{icon:"compass-outline",title:e("This page doesn't exist"),text:e("The link may be old or mistyped."),action:{label:e("Go to Today"),onPress:()=>n.replace("/")}})})})}},742,[768,98,780,785,245]);
+//# sourceMappingURL=/app/_expo/static/js/web/+not-found-ec90c192dfc181149526cf25fe2d21e5.js.map
+//# debugId=797302ff-1897-4b26-9521-bae8b0b5caa2

@@ -42,3 +42,5 @@ __d(function(g,r,i,a,m,e,d){"use strict";m.exports="/app/assets/node_modules/@ex
 __d(function(g,r,i,a,m,e,d){"use strict";m.exports="/app/assets/node_modules/@expo-google-fonts/fraunces/700Bold_Italic/Fraunces_700Bold_Italic.c051d8ea6e94f62ad79ed57304d75165.ttf"},889,[]);
 __d(function(g,r,i,a,m,e,d){"use strict";m.exports="/app/assets/node_modules/@expo-google-fonts/fraunces/800ExtraBold_Italic/Fraunces_800ExtraBold_Italic.5d3601dd56349d0087980d9f2cc7d14c.ttf"},890,[]);
 __d(function(g,r,i,a,m,e,d){"use strict";m.exports="/app/assets/node_modules/@expo-google-fonts/fraunces/900Black_Italic/Fraunces_900Black_Italic.6677d45b62b851f1fd8c6061ff492d9d.ttf"},891,[]);
+//# sourceMappingURL=/app/_expo/static/js/web/_layout-818857c8a4666492d64792708152e969.js.map
+//# debugId=aa62760e-2efe-49ce-8be2-2bcc3676d417
