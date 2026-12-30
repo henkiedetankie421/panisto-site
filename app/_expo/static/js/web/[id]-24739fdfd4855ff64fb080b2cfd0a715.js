@@ -1,5 +1,0 @@
-var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="451db9a2-f8a7-4030-b535-3797cbde8d63",_sentryDebugIdIdentifier="sentry-dbid-451db9a2-f8a7-4030-b535-3797cbde8d63")}catch(e){}
-var SENTRY_RELEASE;SENTRY_RELEASE={name: "Panisto", version: "1.0.0"};
-__d(function(g,r,i,a,m,_e,d){"use strict";Object.defineProperty(_e,'__esModule',{value:!0}),Object.defineProperty(_e,"default",{enumerable:!0,get:function(){return f}});var e,t=r(d[0]),n=r(d[1]),s=(e=n)&&e.__esModule?e:{default:e},u=r(d[2]),l=r(d[3]),c=r(d[4]),o=r(d[5]);function f(){const{wide:e,contentWidth:n}=(0,c.useLayout)(),{id:f,add:x}=(0,t.useLocalSearchParams)();return(0,o.jsxs)(s.default,{className:"flex-1 flex-row bg-canvas",children:[e?(0,o.jsx)(l.ListsColumn,{current:String(f),width:n>=1e3?300:260}):null,(0,o.jsx)(s.default,{className:"flex-1",children:(0,o.jsx)(u.ListView,{listId:String(f),focusAdd:x},String(f))})]})}},758,[768,98,800,854,781,245]);
-//# sourceMappingURL=/app/_expo/static/js/web/[id]-24739fdfd4855ff64fb080b2cfd0a715.js.map
-//# debugId=451db9a2-f8a7-4030-b535-3797cbde8d63
