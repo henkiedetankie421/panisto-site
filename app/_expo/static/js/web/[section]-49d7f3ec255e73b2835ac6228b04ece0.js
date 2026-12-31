@@ -1,0 +1,5 @@
+var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="f06b0225-b132-41d4-8186-ec161c6595bd",_sentryDebugIdIdentifier="sentry-dbid-f06b0225-b132-41d4-8186-ec161c6595bd")}catch(e){}
+var SENTRY_RELEASE;SENTRY_RELEASE={name: "Panisto", version: "1.0.0"};
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return c}});var t=r(d[0]),n=r(d[1]),o=r(d[2]),s=r(d[3]),u=r(d[4]);function c(){const{section:c}=(0,t.useLocalSearchParams)(),l=c in s.SECTION_TITLES?c:"household",{wide:S}=(0,n.useLayout)();return S?(0,u.jsx)(o.SettingsSplit,{section:l}):(0,u.jsx)(s.SettingsSection,{section:l})}},738,[770,783,850,851,245]);
+//# sourceMappingURL=/app/_expo/static/js/web/[section]-49d7f3ec255e73b2835ac6228b04ece0.js.map
+//# debugId=f06b0225-b132-41d4-8186-ec161c6595bd
